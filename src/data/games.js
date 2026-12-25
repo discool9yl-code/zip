@@ -1,0 +1,170 @@
+'use strict';
+
+/** Country flags. */
+const FLAGS = [
+  { code: 'sa', flag: '🇸🇦', name: { ar: 'السعودية', en: 'Saudi Arabia' } },
+  { code: 'ae', flag: '🇦🇪', name: { ar: 'الإمارات', en: 'United Arab Emirates' } },
+  { code: 'eg', flag: '🇪🇬', name: { ar: 'مصر', en: 'Egypt' } },
+  { code: 'kw', flag: '🇰🇼', name: { ar: 'الكويت', en: 'Kuwait' } },
+  { code: 'qa', flag: '🇶🇦', name: { ar: 'قطر', en: 'Qatar' } },
+  { code: 'bh', flag: '🇧🇭', name: { ar: 'البحرين', en: 'Bahrain' } },
+  { code: 'om', flag: '🇴🇲', name: { ar: 'عُمان', en: 'Oman' } },
+  { code: 'jo', flag: '🇯🇴', name: { ar: 'الأردن', en: 'Jordan' } },
+  { code: 'lb', flag: '🇱🇧', name: { ar: 'لبنان', en: 'Lebanon' } },
+  { code: 'iq', flag: '🇮🇶', name: { ar: 'العراق', en: 'Iraq' } },
+  { code: 'sy', flag: '🇸🇾', name: { ar: 'سوريا', en: 'Syria' } },
+  { code: 'ps', flag: '🇵🇸', name: { ar: 'فلسطين', en: 'Palestine' } },
+  { code: 'ye', flag: '🇾🇪', name: { ar: 'اليمن', en: 'Yemen' } },
+  { code: 'ma', flag: '🇲🇦', name: { ar: 'المغرب', en: 'Morocco' } },
+  { code: 'dz', flag: '🇩🇿', name: { ar: 'الجزائر', en: 'Algeria' } },
+  { code: 'tn', flag: '🇹🇳', name: { ar: 'تونس', en: 'Tunisia' } },
+  { code: 'ly', flag: '🇱🇾', name: { ar: 'ليبيا', en: 'Libya' } },
+  { code: 'sd', flag: '🇸🇩', name: { ar: 'السودان', en: 'Sudan' } },
+  { code: 'tr', flag: '🇹🇷', name: { ar: 'تركيا', en: 'Turkey' } },
+  { code: 'fr', flag: '🇫🇷', name: { ar: 'فرنسا', en: 'France' } },
+  { code: 'de', flag: '🇩🇪', name: { ar: 'ألمانيا', en: 'Germany' } },
+  { code: 'it', flag: '🇮🇹', name: { ar: 'إيطاليا', en: 'Italy' } },
+  { code: 'es', flag: '🇪🇸', name: { ar: 'إسبانيا', en: 'Spain' } },
+  { code: 'gb', flag: '🇬🇧', name: { ar: 'بريطانيا', en: 'United Kingdom' } },
+  { code: 'us', flag: '🇺🇸', name: { ar: 'أمريكا', en: 'United States' } },
+  { code: 'ca', flag: '🇨🇦', name: { ar: 'كندا', en: 'Canada' } },
+  { code: 'br', flag: '🇧🇷', name: { ar: 'البرازيل', en: 'Brazil' } },
+  { code: 'jp', flag: '🇯🇵', name: { ar: 'اليابان', en: 'Japan' } },
+  { code: 'cn', flag: '🇨🇳', name: { ar: 'الصين', en: 'China' } },
+  { code: 'in', flag: '🇮🇳', name: { ar: 'الهند', en: 'India' } },
+  { code: 'ru', flag: '🇷🇺', name: { ar: 'روسيا', en: 'Russia' } },
+];
+
+/** Countries and their capitals. */
+const CAPITALS = [
+  { country: { ar: 'السعودية', en: 'Saudi Arabia' }, capital: { ar: 'الرياض', en: 'Riyadh' } },
+  { country: { ar: 'مصر', en: 'Egypt' }, capital: { ar: 'القاهرة', en: 'Cairo' } },
+  { country: { ar: 'الإمارات', en: 'United Arab Emirates' }, capital: { ar: 'أبوظبي', en: 'Abu Dhabi' } },
+  { country: { ar: 'الكويت', en: 'Kuwait' }, capital: { ar: 'الكويت', en: 'Kuwait City' } },
+  { country: { ar: 'قطر', en: 'Qatar' }, capital: { ar: 'الدوحة', en: 'Doha' } },
+  { country: { ar: 'البحرين', en: 'Bahrain' }, capital: { ar: 'المنامة', en: 'Manama' } },
+  { country: { ar: 'عُمان', en: 'Oman' }, capital: { ar: 'مسقط', en: 'Muscat' } },
+  { country: { ar: 'الأردن', en: 'Jordan' }, capital: { ar: 'عمّان', en: 'Amman' } },
+  { country: { ar: 'لبنان', en: 'Lebanon' }, capital: { ar: 'بيروت', en: 'Beirut' } },
+  { country: { ar: 'العراق', en: 'Iraq' }, capital: { ar: 'بغداد', en: 'Baghdad' } },
+  { country: { ar: 'سوريا', en: 'Syria' }, capital: { ar: 'دمشق', en: 'Damascus' } },
+  { country: { ar: 'المغرب', en: 'Morocco' }, capital: { ar: 'الرباط', en: 'Rabat' } },
+  { country: { ar: 'الجزائر', en: 'Algeria' }, capital: { ar: 'الجزائر', en: 'Algiers' } },
+  { country: { ar: 'تونس', en: 'Tunisia' }, capital: { ar: 'تونس', en: 'Tunis' } },
+  { country: { ar: 'ليبيا', en: 'Libya' }, capital: { ar: 'طرابلس', en: 'Tripoli' } },
+  { country: { ar: 'السودان', en: 'Sudan' }, capital: { ar: 'الخرطوم', en: 'Khartoum' } },
+  { country: { ar: 'تركيا', en: 'Turkey' }, capital: { ar: 'أنقرة', en: 'Ankara' } },
+  { country: { ar: 'فرنسا', en: 'France' }, capital: { ar: 'باريس', en: 'Paris' } },
+  { country: { ar: 'ألمانيا', en: 'Germany' }, capital: { ar: 'برلين', en: 'Berlin' } },
+  { country: { ar: 'إيطاليا', en: 'Italy' }, capital: { ar: 'روما', en: 'Rome' } },
+  { country: { ar: 'إسبانيا', en: 'Spain' }, capital: { ar: 'مدريد', en: 'Madrid' } },
+  { country: { ar: 'بريطانيا', en: 'United Kingdom' }, capital: { ar: 'لندن', en: 'London' } },
+  { country: { ar: 'أمريكا', en: 'United States' }, capital: { ar: 'واشنطن', en: 'Washington' } },
+  { country: { ar: 'كندا', en: 'Canada' }, capital: { ar: 'أوتاوا', en: 'Ottawa' } },
+  { country: { ar: 'البرازيل', en: 'Brazil' }, capital: { ar: 'برازيليا', en: 'Brasília' } },
+  { country: { ar: 'اليابان', en: 'Japan' }, capital: { ar: 'طوكيو', en: 'Tokyo' } },
+  { country: { ar: 'الصين', en: 'China' }, capital: { ar: 'بكين', en: 'Beijing' } },
+  { country: { ar: 'الهند', en: 'India' }, capital: { ar: 'نيودلهي', en: 'New Delhi' } },
+  { country: { ar: 'روسيا', en: 'Russia' }, capital: { ar: 'موسكو', en: 'Moscow' } },
+];
+
+/** General knowledge questions. */
+const TRIVIA = [
+  { q: { ar: 'ما أطول نهر في العالم؟', en: 'What is the longest river in the world?' }, a: { ar: 'النيل', en: 'Nile' } },
+  { q: { ar: 'ما أكبر كوكب في النظام الشمسي؟', en: 'What is the largest planet in the solar system?' }, a: { ar: 'المشتري', en: 'Jupiter' } },
+  { q: { ar: 'كم عدد أيام السنة الكبيسة؟', en: 'How many days are in a leap year?' }, a: { ar: '366', en: '366' } },
+  { q: { ar: 'في أي دولة توجد الأهرامات؟', en: 'In which country are the pyramids?' }, a: { ar: 'مصر', en: 'Egypt' } },
+  { q: { ar: 'ما أسرع حيوان بري؟', en: 'What is the fastest land animal?' }, a: { ar: 'الفهد', en: 'Cheetah' } },
+  { q: { ar: 'كم عدد قارات العالم؟', en: 'How many continents are there?' }, a: { ar: '7', en: '7' } },
+  { q: { ar: 'ما أصغر دولة في العالم؟', en: 'What is the smallest country in the world?' }, a: { ar: 'الفاتيكان', en: 'Vatican' } },
+  { q: { ar: 'من رسم لوحة الموناليزا؟', en: 'Who painted the Mona Lisa?' }, a: { ar: 'دافنشي', en: 'Da Vinci' } },
+  { q: { ar: 'ما العنصر الكيميائي O؟', en: 'What is the chemical element O?' }, a: { ar: 'الأكسجين', en: 'Oxygen' } },
+  { q: { ar: 'كم ثانية في الساعة الواحدة؟', en: 'How many seconds are in an hour?' }, a: { ar: '3600', en: '3600' } },
+  { q: { ar: 'ما أكبر محيط في العالم؟', en: 'What is the largest ocean?' }, a: { ar: 'الهادي', en: 'Pacific' } },
+  { q: { ar: 'ما الكوكب الأحمر؟', en: 'Which planet is known as the red planet?' }, a: { ar: 'المريخ', en: 'Mars' } },
+  { q: { ar: 'كم لاعبًا في فريق كرة القدم؟', en: 'How many players are on a football team?' }, a: { ar: '11', en: '11' } },
+  { q: { ar: 'ما عاصمة اليابان؟', en: 'What is the capital of Japan?' }, a: { ar: 'طوكيو', en: 'Tokyo' } },
+  { q: { ar: 'ما الغاز الذي نتنفسه؟', en: 'Which gas do we breathe in?' }, a: { ar: 'الأكسجين', en: 'Oxygen' } },
+];
+
+/** Riddles. */
+const RIDDLES = [
+  { q: { ar: 'شيء إذا أخذت منه كبر… ما هو؟', en: 'What grows bigger the more you take from it?' }, a: { ar: 'الحفرة', en: 'A hole' } },
+  { q: { ar: 'له أسنان ولا يعض… ما هو؟', en: 'It has teeth but cannot bite. What is it?' }, a: { ar: 'المشط', en: 'A comb' } },
+  { q: { ar: 'يمشي بلا رجلين ويبكي بلا عينين… ما هو؟', en: 'It walks without legs and cries without eyes. What is it?' }, a: { ar: 'السحاب', en: 'A cloud' } },
+  { q: { ar: 'كلما زاد نقص… ما هو؟', en: 'The more it grows, the less you see. What is it?' }, a: { ar: 'العمر', en: 'Age' } },
+  { q: { ar: 'بيت بلا أبواب ولا نوافذ… ما هو؟', en: 'A house with no doors or windows. What is it?' }, a: { ar: 'البيض', en: 'An egg' } },
+  { q: { ar: 'له وجه وعقارب لكن بلا جسد… ما هو؟', en: 'It has a face and hands but no body. What is it?' }, a: { ar: 'الساعة', en: 'A clock' } },
+  { q: { ar: 'أخضر في الأرض وأسود في السوق وأحمر في البيت… ما هو؟', en: 'Green on the ground, black in the market, red at home. What is it?' }, a: { ar: 'الشاي', en: 'Tea' } },
+  { q: { ar: 'يمشي معك دائمًا لكنك لا تراه ليلًا… ما هو؟', en: 'It follows you all day but disappears at night. What is it?' }, a: { ar: 'الظل', en: 'Your shadow' } },
+];
+
+/** Emoji quizzes. */
+const EMOJI_QUIZ = [
+  { emoji: '🦁👑', a: { ar: 'الأسد الملك', en: 'The Lion King' } },
+  { emoji: '❄️👸', a: { ar: 'فروزن', en: 'Frozen' } },
+  { emoji: '🕷️🦸', a: { ar: 'سبايدرمان', en: 'Spider-Man' } },
+  { emoji: '🐠🔍', a: { ar: 'البحث عن نيمو', en: 'Finding Nemo' } },
+  { emoji: '🚢🧊', a: { ar: 'تايتانيك', en: 'Titanic' } },
+  { emoji: '🧙‍♂️💍', a: { ar: 'سيد الخواتم', en: 'Lord of the Rings' } },
+  { emoji: '🐻🍯', a: { ar: 'ويني ذا بوه', en: 'Winnie the Pooh' } },
+  { emoji: '🌌⚔️', a: { ar: 'حرب النجوم', en: 'Star Wars' } },
+  { emoji: '🍫🏭', a: { ar: 'تشارلي ومصنع الشوكولاتة', en: 'Charlie and the Chocolate Factory' } },
+  { emoji: '🦖🏞️', a: { ar: 'الحديقة الجوراسية', en: 'Jurassic Park' } },
+  { emoji: '👻🚫', a: { ar: 'صائدو الأشباح', en: 'Ghostbusters' } },
+  { emoji: '🐟🌊', a: { ar: 'نيمو', en: 'Nemo' } },
+];
+
+/** Words for scramble / reverse games. */
+const WORDS = [
+  { ar: 'مدرسة', en: 'school' },
+  { ar: 'كتاب', en: 'book' },
+  { ar: 'قمر', en: 'moon' },
+  { ar: 'شمس', en: 'sun' },
+  { ar: 'بحر', en: 'sea' },
+  { ar: 'جبل', en: 'mountain' },
+  { ar: 'قلم', en: 'pen' },
+  { ar: 'وردة', en: 'rose' },
+  { ar: 'تفاحة', en: 'apple' },
+  { ar: 'سيارة', en: 'car' },
+  { ar: 'طائرة', en: 'airplane' },
+  { ar: 'حاسوب', en: 'computer' },
+  { ar: 'هاتف', en: 'phone' },
+  { ar: 'مفتاح', en: 'key' },
+  { ar: 'نافذة', en: 'window' },
+  { ar: 'صديق', en: 'friend' },
+  { ar: 'عائلة', en: 'family' },
+  { ar: 'مدينة', en: 'city' },
+  { ar: 'حديقة', en: 'garden' },
+  { ar: 'نجمة', en: 'star' },
+];
+
+/** Sentences for the speed game. */
+const SPEED_SENTENCES = {
+  ar: [
+    'السرعة لا تعني التسرع بل الدقة في الوقت المناسب',
+    'العلم نور والجهل ظلام',
+    'من جد وجد ومن زرع حصد',
+    'الصبر مفتاح الفرج',
+    'الوقت كالسيف إن لم تقطعه قطعك',
+    'خير الكلام ما قل ودل',
+    'السعادة قرار وليست صدفة',
+    'العقل السليم في الجسم السليم',
+    'تعلم شيئًا جديدًا كل يوم',
+    'القوة في الاتحاد لا في الفرقة',
+  ],
+  en: [
+    'The quick brown fox jumps over the lazy dog',
+    'Practice makes perfect every single day',
+    'Knowledge is power but action is everything',
+    'Small steps every day lead to big results',
+    'Patience is the key that opens every door',
+    'The best time to start was yesterday',
+    'Stay curious and keep learning always',
+    'A calm mind solves the hardest problems',
+    'Teamwork turns impossible tasks into easy ones',
+    'Speak clearly and think before you act',
+  ],
+};
+
+module.exports = { FLAGS, CAPITALS, TRIVIA, RIDDLES, EMOJI_QUIZ, WORDS, SPEED_SENTENCES };

@@ -1,0 +1,7 @@
+node_modules
+backups
+*.tar.gz
+loayx-*.tar.gz
+loayx-env-PRIVATE.txt
+.env
+/tmp

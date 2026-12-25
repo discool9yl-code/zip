@@ -1,0 +1,21 @@
+app = "loayx"
+primary_region = "iad"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[[mounts]]
+  source = "loayx_data"
+  destination = "/app/data"
+
+[env]
+  NODE_ENV = "production"
+  DATABASE_PATH = "/app/data/loayx.sqlite"
+
+[[services]]
+  internal_port = 8080
+  processes = ["app"]
+
+  [[services.ports]]
+    port = 80
+    handlers = ["http"]

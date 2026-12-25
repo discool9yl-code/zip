@@ -1,0 +1,2114 @@
+[
+  {
+    "type": "emoji",
+    "name": "xp",
+    "file": "emojis/xp.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 2460
+  },
+  {
+    "type": "emoji-hd",
+    "name": "xp",
+    "file": "emojis/hd/xp.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 17907
+  },
+  {
+    "type": "emoji",
+    "name": "level",
+    "file": "emojis/level.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 10413
+  },
+  {
+    "type": "emoji-hd",
+    "name": "level",
+    "file": "emojis/hd/level.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 64216
+  },
+  {
+    "type": "emoji",
+    "name": "coins",
+    "file": "emojis/coins.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 13988
+  },
+  {
+    "type": "emoji-hd",
+    "name": "coins",
+    "file": "emojis/hd/coins.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 79984
+  },
+  {
+    "type": "emoji",
+    "name": "loayxcoin",
+    "file": "emojis/loayxcoin.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 21179
+  },
+  {
+    "type": "emoji-hd",
+    "name": "loayxcoin",
+    "file": "emojis/hd/loayxcoin.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 128409
+  },
+  {
+    "type": "emoji",
+    "name": "wallet",
+    "file": "emojis/wallet.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 14605
+  },
+  {
+    "type": "emoji-hd",
+    "name": "wallet",
+    "file": "emojis/hd/wallet.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 89078
+  },
+  {
+    "type": "emoji",
+    "name": "shop",
+    "file": "emojis/shop.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 14570
+  },
+  {
+    "type": "emoji-hd",
+    "name": "shop",
+    "file": "emojis/hd/shop.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 88979
+  },
+  {
+    "type": "emoji",
+    "name": "inventory",
+    "file": "emojis/inventory.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 13664
+  },
+  {
+    "type": "emoji-hd",
+    "name": "inventory",
+    "file": "emojis/hd/inventory.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 83048
+  },
+  {
+    "type": "emoji",
+    "name": "profile",
+    "file": "emojis/profile.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 14663
+  },
+  {
+    "type": "emoji-hd",
+    "name": "profile",
+    "file": "emojis/hd/profile.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 81683
+  },
+  {
+    "type": "emoji",
+    "name": "rank",
+    "file": "emojis/rank.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 14424
+  },
+  {
+    "type": "emoji-hd",
+    "name": "rank",
+    "file": "emojis/hd/rank.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 80421
+  },
+  {
+    "type": "emoji",
+    "name": "badge",
+    "file": "emojis/badge.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 14453
+  },
+  {
+    "type": "emoji-hd",
+    "name": "badge",
+    "file": "emojis/hd/badge.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 82168
+  },
+  {
+    "type": "emoji",
+    "name": "achievement",
+    "file": "emojis/achievement.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 14456
+  },
+  {
+    "type": "emoji-hd",
+    "name": "achievement",
+    "file": "emojis/hd/achievement.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 83629
+  },
+  {
+    "type": "emoji",
+    "name": "mission",
+    "file": "emojis/mission.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 12949
+  },
+  {
+    "type": "emoji-hd",
+    "name": "mission",
+    "file": "emojis/hd/mission.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 78913
+  },
+  {
+    "type": "emoji",
+    "name": "season",
+    "file": "emojis/season.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 13958
+  },
+  {
+    "type": "emoji-hd",
+    "name": "season",
+    "file": "emojis/hd/season.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 82674
+  },
+  {
+    "type": "emoji",
+    "name": "gift",
+    "file": "emojis/gift.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 15221
+  },
+  {
+    "type": "emoji-hd",
+    "name": "gift",
+    "file": "emojis/hd/gift.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 91313
+  },
+  {
+    "type": "emoji",
+    "name": "ticket",
+    "file": "emojis/ticket.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 10895
+  },
+  {
+    "type": "emoji-hd",
+    "name": "ticket",
+    "file": "emojis/hd/ticket.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 64107
+  },
+  {
+    "type": "emoji",
+    "name": "suggestion",
+    "file": "emojis/suggestion.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 15794
+  },
+  {
+    "type": "emoji-hd",
+    "name": "suggestion",
+    "file": "emojis/hd/suggestion.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 86970
+  },
+  {
+    "type": "emoji",
+    "name": "poll",
+    "file": "emojis/poll.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 13269
+  },
+  {
+    "type": "emoji-hd",
+    "name": "poll",
+    "file": "emojis/hd/poll.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 76031
+  },
+  {
+    "type": "emoji",
+    "name": "shield",
+    "file": "emojis/shield.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 15999
+  },
+  {
+    "type": "emoji-hd",
+    "name": "shield",
+    "file": "emojis/hd/shield.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 92134
+  },
+  {
+    "type": "emoji",
+    "name": "security",
+    "file": "emojis/security.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 11499
+  },
+  {
+    "type": "emoji-hd",
+    "name": "security",
+    "file": "emojis/hd/security.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 68448
+  },
+  {
+    "type": "emoji",
+    "name": "moderator",
+    "file": "emojis/moderator.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 14167
+  },
+  {
+    "type": "emoji-hd",
+    "name": "moderator",
+    "file": "emojis/hd/moderator.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 75756
+  },
+  {
+    "type": "emoji",
+    "name": "admin",
+    "file": "emojis/admin.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 19091
+  },
+  {
+    "type": "emoji-hd",
+    "name": "admin",
+    "file": "emojis/hd/admin.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 107319
+  },
+  {
+    "type": "emoji",
+    "name": "music",
+    "file": "emojis/music.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 15834
+  },
+  {
+    "type": "emoji-hd",
+    "name": "music",
+    "file": "emojis/hd/music.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 100297
+  },
+  {
+    "type": "emoji",
+    "name": "play",
+    "file": "emojis/play.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 2255
+  },
+  {
+    "type": "emoji-hd",
+    "name": "play",
+    "file": "emojis/hd/play.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 15626
+  },
+  {
+    "type": "emoji",
+    "name": "pause",
+    "file": "emojis/pause.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 2261
+  },
+  {
+    "type": "emoji-hd",
+    "name": "pause",
+    "file": "emojis/hd/pause.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 19301
+  },
+  {
+    "type": "emoji",
+    "name": "skip",
+    "file": "emojis/skip.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 2777
+  },
+  {
+    "type": "emoji-hd",
+    "name": "skip",
+    "file": "emojis/hd/skip.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 23191
+  },
+  {
+    "type": "emoji",
+    "name": "queue",
+    "file": "emojis/queue.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 10377
+  },
+  {
+    "type": "emoji-hd",
+    "name": "queue",
+    "file": "emojis/hd/queue.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 61215
+  },
+  {
+    "type": "emoji",
+    "name": "crown",
+    "file": "emojis/crown.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 3515
+  },
+  {
+    "type": "emoji-hd",
+    "name": "crown",
+    "file": "emojis/hd/crown.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 29126
+  },
+  {
+    "type": "emoji",
+    "name": "star",
+    "file": "emojis/star.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 3935
+  },
+  {
+    "type": "emoji-hd",
+    "name": "star",
+    "file": "emojis/hd/star.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 29168
+  },
+  {
+    "type": "emoji",
+    "name": "heart",
+    "file": "emojis/heart.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 3651
+  },
+  {
+    "type": "emoji-hd",
+    "name": "heart",
+    "file": "emojis/hd/heart.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 30538
+  },
+  {
+    "type": "emoji",
+    "name": "trophy",
+    "file": "emojis/trophy.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 16574
+  },
+  {
+    "type": "emoji-hd",
+    "name": "trophy",
+    "file": "emojis/hd/trophy.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 98674
+  },
+  {
+    "type": "emoji",
+    "name": "loading",
+    "file": "emojis/loading.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 17669
+  },
+  {
+    "type": "emoji-hd",
+    "name": "loading",
+    "file": "emojis/hd/loading.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 96407
+  },
+  {
+    "type": "emoji",
+    "name": "success",
+    "file": "emojis/success.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 18868
+  },
+  {
+    "type": "emoji-hd",
+    "name": "success",
+    "file": "emojis/hd/success.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 100251
+  },
+  {
+    "type": "emoji",
+    "name": "error",
+    "file": "emojis/error.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 18603
+  },
+  {
+    "type": "emoji-hd",
+    "name": "error",
+    "file": "emojis/hd/error.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 98304
+  },
+  {
+    "type": "emoji",
+    "name": "warning",
+    "file": "emojis/warning.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 13698
+  },
+  {
+    "type": "emoji-hd",
+    "name": "warning",
+    "file": "emojis/hd/warning.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 81934
+  },
+  {
+    "type": "emoji",
+    "name": "search",
+    "file": "emojis/search.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 15361
+  },
+  {
+    "type": "emoji-hd",
+    "name": "search",
+    "file": "emojis/hd/search.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 85283
+  },
+  {
+    "type": "emoji",
+    "name": "clock",
+    "file": "emojis/clock.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 18272
+  },
+  {
+    "type": "emoji-hd",
+    "name": "clock",
+    "file": "emojis/hd/clock.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 98976
+  },
+  {
+    "type": "emoji",
+    "name": "globe",
+    "file": "emojis/globe.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 18265
+  },
+  {
+    "type": "emoji-hd",
+    "name": "globe",
+    "file": "emojis/hd/globe.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 104165
+  },
+  {
+    "type": "emoji",
+    "name": "refresh",
+    "file": "emojis/refresh.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 17069
+  },
+  {
+    "type": "emoji-hd",
+    "name": "refresh",
+    "file": "emojis/hd/refresh.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 92311
+  },
+  {
+    "type": "emoji",
+    "name": "book",
+    "file": "emojis/book.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 14046
+  },
+  {
+    "type": "emoji-hd",
+    "name": "book",
+    "file": "emojis/hd/book.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 83005
+  },
+  {
+    "type": "emoji",
+    "name": "sparkle",
+    "file": "emojis/sparkle.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 2239
+  },
+  {
+    "type": "emoji-hd",
+    "name": "sparkle",
+    "file": "emojis/hd/sparkle.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 14256
+  },
+  {
+    "type": "emoji",
+    "name": "gem",
+    "file": "emojis/gem.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 14969
+  },
+  {
+    "type": "emoji-hd",
+    "name": "gem",
+    "file": "emojis/hd/gem.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 85678
+  },
+  {
+    "type": "emoji",
+    "name": "info",
+    "file": "emojis/info.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 18072
+  },
+  {
+    "type": "emoji-hd",
+    "name": "info",
+    "file": "emojis/hd/info.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 96614
+  },
+  {
+    "type": "emoji",
+    "name": "online",
+    "file": "emojis/online.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 17867
+  },
+  {
+    "type": "emoji-hd",
+    "name": "online",
+    "file": "emojis/hd/online.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 99182
+  },
+  {
+    "type": "emoji",
+    "name": "offline",
+    "file": "emojis/offline.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 19523
+  },
+  {
+    "type": "emoji-hd",
+    "name": "offline",
+    "file": "emojis/hd/offline.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 102828
+  },
+  {
+    "type": "emoji",
+    "name": "verified",
+    "file": "emojis/verified.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 19947
+  },
+  {
+    "type": "emoji-hd",
+    "name": "verified",
+    "file": "emojis/hd/verified.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 111080
+  },
+  {
+    "type": "emoji",
+    "name": "bank",
+    "file": "emojis/bank.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 14837
+  },
+  {
+    "type": "emoji-hd",
+    "name": "bank",
+    "file": "emojis/hd/bank.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 85266
+  },
+  {
+    "type": "emoji",
+    "name": "deposit",
+    "file": "emojis/deposit.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 12962
+  },
+  {
+    "type": "emoji-hd",
+    "name": "deposit",
+    "file": "emojis/hd/deposit.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 83504
+  },
+  {
+    "type": "emoji",
+    "name": "withdraw",
+    "file": "emojis/withdraw.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 13542
+  },
+  {
+    "type": "emoji-hd",
+    "name": "withdraw",
+    "file": "emojis/hd/withdraw.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 84631
+  },
+  {
+    "type": "emoji",
+    "name": "transfer",
+    "file": "emojis/transfer.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 13442
+  },
+  {
+    "type": "emoji-hd",
+    "name": "transfer",
+    "file": "emojis/hd/transfer.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 75779
+  },
+  {
+    "type": "emoji",
+    "name": "investment",
+    "file": "emojis/investment.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 12337
+  },
+  {
+    "type": "emoji-hd",
+    "name": "investment",
+    "file": "emojis/hd/investment.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 66968
+  },
+  {
+    "type": "emoji",
+    "name": "profit",
+    "file": "emojis/profit.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 10964
+  },
+  {
+    "type": "emoji-hd",
+    "name": "profit",
+    "file": "emojis/hd/profit.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 58937
+  },
+  {
+    "type": "emoji",
+    "name": "loss",
+    "file": "emojis/loss.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 11281
+  },
+  {
+    "type": "emoji-hd",
+    "name": "loss",
+    "file": "emojis/hd/loss.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 59799
+  },
+  {
+    "type": "emoji",
+    "name": "property",
+    "file": "emojis/property.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 15702
+  },
+  {
+    "type": "emoji-hd",
+    "name": "property",
+    "file": "emojis/hd/property.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 90096
+  },
+  {
+    "type": "emoji",
+    "name": "business",
+    "file": "emojis/business.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 16068
+  },
+  {
+    "type": "emoji-hd",
+    "name": "business",
+    "file": "emojis/hd/business.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 99352
+  },
+  {
+    "type": "emoji",
+    "name": "stop",
+    "file": "emojis/stop.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 12547
+  },
+  {
+    "type": "emoji-hd",
+    "name": "stop",
+    "file": "emojis/hd/stop.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 76647
+  },
+  {
+    "type": "emoji",
+    "name": "previous",
+    "file": "emojis/previous.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 2421
+  },
+  {
+    "type": "emoji-hd",
+    "name": "previous",
+    "file": "emojis/hd/previous.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 16676
+  },
+  {
+    "type": "emoji",
+    "name": "volume",
+    "file": "emojis/volume.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 15487
+  },
+  {
+    "type": "emoji-hd",
+    "name": "volume",
+    "file": "emojis/hd/volume.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 96396
+  },
+  {
+    "type": "emoji",
+    "name": "shuffle",
+    "file": "emojis/shuffle.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 18291
+  },
+  {
+    "type": "emoji-hd",
+    "name": "shuffle",
+    "file": "emojis/hd/shuffle.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 114976
+  },
+  {
+    "type": "emoji",
+    "name": "repeat",
+    "file": "emojis/repeat.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 18551
+  },
+  {
+    "type": "emoji-hd",
+    "name": "repeat",
+    "file": "emojis/hd/repeat.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 107452
+  },
+  {
+    "type": "emoji",
+    "name": "nowplaying",
+    "file": "emojis/nowplaying.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 18177
+  },
+  {
+    "type": "emoji-hd",
+    "name": "nowplaying",
+    "file": "emojis/hd/nowplaying.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 99827
+  },
+  {
+    "type": "emoji",
+    "name": "flags",
+    "file": "emojis/flags.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 11678
+  },
+  {
+    "type": "emoji-hd",
+    "name": "flags",
+    "file": "emojis/hd/flags.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 67339
+  },
+  {
+    "type": "emoji",
+    "name": "xo",
+    "file": "emojis/xo.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 12633
+  },
+  {
+    "type": "emoji-hd",
+    "name": "xo",
+    "file": "emojis/hd/xo.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 70962
+  },
+  {
+    "type": "emoji",
+    "name": "winner",
+    "file": "emojis/winner.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 15269
+  },
+  {
+    "type": "emoji-hd",
+    "name": "winner",
+    "file": "emojis/hd/winner.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 84805
+  },
+  {
+    "type": "emoji",
+    "name": "timer",
+    "file": "emojis/timer.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 15189
+  },
+  {
+    "type": "emoji-hd",
+    "name": "timer",
+    "file": "emojis/hd/timer.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 94322
+  },
+  {
+    "type": "emoji",
+    "name": "correct",
+    "file": "emojis/correct.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 17947
+  },
+  {
+    "type": "emoji-hd",
+    "name": "correct",
+    "file": "emojis/hd/correct.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 98950
+  },
+  {
+    "type": "emoji",
+    "name": "wrong",
+    "file": "emojis/wrong.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 16900
+  },
+  {
+    "type": "emoji-hd",
+    "name": "wrong",
+    "file": "emojis/hd/wrong.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 94332
+  },
+  {
+    "type": "emoji",
+    "name": "score",
+    "file": "emojis/score.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 19749
+  },
+  {
+    "type": "emoji-hd",
+    "name": "score",
+    "file": "emojis/hd/score.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 110276
+  },
+  {
+    "type": "emoji",
+    "name": "friends",
+    "file": "emojis/friends.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 19598
+  },
+  {
+    "type": "emoji-hd",
+    "name": "friends",
+    "file": "emojis/hd/friends.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 120703
+  },
+  {
+    "type": "emoji",
+    "name": "reputation",
+    "file": "emojis/reputation.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 18139
+  },
+  {
+    "type": "emoji-hd",
+    "name": "reputation",
+    "file": "emojis/hd/reputation.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 110528
+  },
+  {
+    "type": "emoji",
+    "name": "participants",
+    "file": "emojis/participants.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 16925
+  },
+  {
+    "type": "emoji-hd",
+    "name": "participants",
+    "file": "emojis/hd/participants.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 96517
+  },
+  {
+    "type": "emoji",
+    "name": "ban",
+    "file": "emojis/ban.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 19523
+  },
+  {
+    "type": "emoji-hd",
+    "name": "ban",
+    "file": "emojis/hd/ban.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 102828
+  },
+  {
+    "type": "emoji",
+    "name": "kick",
+    "file": "emojis/kick.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 12784
+  },
+  {
+    "type": "emoji-hd",
+    "name": "kick",
+    "file": "emojis/hd/kick.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 76358
+  },
+  {
+    "type": "emoji",
+    "name": "mute",
+    "file": "emojis/mute.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 18375
+  },
+  {
+    "type": "emoji-hd",
+    "name": "mute",
+    "file": "emojis/hd/mute.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 111275
+  },
+  {
+    "type": "emoji",
+    "name": "warn",
+    "file": "emojis/warn.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 13698
+  },
+  {
+    "type": "emoji-hd",
+    "name": "warn",
+    "file": "emojis/hd/warn.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 81934
+  },
+  {
+    "type": "emoji",
+    "name": "protection",
+    "file": "emojis/protection.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 17200
+  },
+  {
+    "type": "emoji-hd",
+    "name": "protection",
+    "file": "emojis/hd/protection.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 94276
+  },
+  {
+    "type": "emoji",
+    "name": "logs",
+    "file": "emojis/logs.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 13079
+  },
+  {
+    "type": "emoji-hd",
+    "name": "logs",
+    "file": "emojis/hd/logs.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 77479
+  },
+  {
+    "type": "emoji",
+    "name": "settings",
+    "file": "emojis/settings.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 19091
+  },
+  {
+    "type": "emoji-hd",
+    "name": "settings",
+    "file": "emojis/hd/settings.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 107319
+  },
+  {
+    "type": "emoji",
+    "name": "sysadmin",
+    "file": "emojis/sysadmin.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 17012
+  },
+  {
+    "type": "emoji-hd",
+    "name": "sysadmin",
+    "file": "emojis/hd/sysadmin.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 101810
+  },
+  {
+    "type": "emoji",
+    "name": "preferences",
+    "file": "emojis/preferences.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 14430
+  },
+  {
+    "type": "emoji-hd",
+    "name": "preferences",
+    "file": "emojis/hd/preferences.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 83794
+  },
+  {
+    "type": "emoji",
+    "name": "serveradmin",
+    "file": "emojis/serveradmin.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 16074
+  },
+  {
+    "type": "emoji-hd",
+    "name": "serveradmin",
+    "file": "emojis/hd/serveradmin.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 91391
+  },
+  {
+    "type": "emoji",
+    "name": "toolbox",
+    "file": "emojis/toolbox.png",
+    "width": 128,
+    "height": 128,
+    "bytes": 13922
+  },
+  {
+    "type": "emoji-hd",
+    "name": "toolbox",
+    "file": "emojis/hd/toolbox.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 85629
+  },
+  {
+    "type": "icon-svg",
+    "name": "home",
+    "file": "icons/svg/home.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 304
+  },
+  {
+    "type": "icon-png",
+    "name": "home",
+    "file": "icons/png/home.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 1418
+  },
+  {
+    "type": "icon-svg",
+    "name": "profile",
+    "file": "icons/svg/profile.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 302
+  },
+  {
+    "type": "icon-png",
+    "name": "profile",
+    "file": "icons/png/profile.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 2463
+  },
+  {
+    "type": "icon-svg",
+    "name": "rank",
+    "file": "icons/svg/rank.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 374
+  },
+  {
+    "type": "icon-png",
+    "name": "rank",
+    "file": "icons/png/rank.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 3243
+  },
+  {
+    "type": "icon-svg",
+    "name": "xp",
+    "file": "icons/svg/xp.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 273
+  },
+  {
+    "type": "icon-png",
+    "name": "xp",
+    "file": "icons/png/xp.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 1260
+  },
+  {
+    "type": "icon-svg",
+    "name": "level",
+    "file": "icons/svg/level.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 277
+  },
+  {
+    "type": "icon-png",
+    "name": "level",
+    "file": "icons/png/level.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 903
+  },
+  {
+    "type": "icon-svg",
+    "name": "coins",
+    "file": "icons/svg/coins.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 355
+  },
+  {
+    "type": "icon-png",
+    "name": "coins",
+    "file": "icons/png/coins.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 2091
+  },
+  {
+    "type": "icon-svg",
+    "name": "loayxcoin",
+    "file": "icons/svg/loayxcoin.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 375
+  },
+  {
+    "type": "icon-png",
+    "name": "loayxcoin",
+    "file": "icons/png/loayxcoin.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 4847
+  },
+  {
+    "type": "icon-svg",
+    "name": "wallet",
+    "file": "icons/svg/wallet.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 394
+  },
+  {
+    "type": "icon-png",
+    "name": "wallet",
+    "file": "icons/png/wallet.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 1596
+  },
+  {
+    "type": "icon-svg",
+    "name": "bank",
+    "file": "icons/svg/bank.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 319
+  },
+  {
+    "type": "icon-png",
+    "name": "bank",
+    "file": "icons/png/bank.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 1193
+  },
+  {
+    "type": "icon-svg",
+    "name": "shop",
+    "file": "icons/svg/shop.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 296
+  },
+  {
+    "type": "icon-png",
+    "name": "shop",
+    "file": "icons/png/shop.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 1701
+  },
+  {
+    "type": "icon-svg",
+    "name": "inventory",
+    "file": "icons/svg/inventory.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 300
+  },
+  {
+    "type": "icon-png",
+    "name": "inventory",
+    "file": "icons/png/inventory.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 1046
+  },
+  {
+    "type": "icon-svg",
+    "name": "gift",
+    "file": "icons/svg/gift.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 391
+  },
+  {
+    "type": "icon-png",
+    "name": "gift",
+    "file": "icons/png/gift.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 1876
+  },
+  {
+    "type": "icon-svg",
+    "name": "trade",
+    "file": "icons/svg/trade.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 264
+  },
+  {
+    "type": "icon-png",
+    "name": "trade",
+    "file": "icons/png/trade.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 861
+  },
+  {
+    "type": "icon-svg",
+    "name": "badge",
+    "file": "icons/svg/badge.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 341
+  },
+  {
+    "type": "icon-png",
+    "name": "badge",
+    "file": "icons/png/badge.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 3272
+  },
+  {
+    "type": "icon-svg",
+    "name": "achievement",
+    "file": "icons/svg/achievement.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 355
+  },
+  {
+    "type": "icon-png",
+    "name": "achievement",
+    "file": "icons/png/achievement.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 1858
+  },
+  {
+    "type": "icon-svg",
+    "name": "mission",
+    "file": "icons/svg/mission.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 309
+  },
+  {
+    "type": "icon-png",
+    "name": "mission",
+    "file": "icons/png/mission.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 1319
+  },
+  {
+    "type": "icon-svg",
+    "name": "season",
+    "file": "icons/svg/season.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 320
+  },
+  {
+    "type": "icon-png",
+    "name": "season",
+    "file": "icons/png/season.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 1049
+  },
+  {
+    "type": "icon-svg",
+    "name": "leaderboard",
+    "file": "icons/svg/leaderboard.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 298
+  },
+  {
+    "type": "icon-png",
+    "name": "leaderboard",
+    "file": "icons/png/leaderboard.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 834
+  },
+  {
+    "type": "icon-svg",
+    "name": "moderation",
+    "file": "icons/svg/moderation.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 323
+  },
+  {
+    "type": "icon-png",
+    "name": "moderation",
+    "file": "icons/png/moderation.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 1418
+  },
+  {
+    "type": "icon-svg",
+    "name": "warn",
+    "file": "icons/svg/warn.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 282
+  },
+  {
+    "type": "icon-png",
+    "name": "warn",
+    "file": "icons/png/warn.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 1865
+  },
+  {
+    "type": "icon-svg",
+    "name": "timeout",
+    "file": "icons/svg/timeout.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 282
+  },
+  {
+    "type": "icon-png",
+    "name": "timeout",
+    "file": "icons/png/timeout.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 3114
+  },
+  {
+    "type": "icon-svg",
+    "name": "ban",
+    "file": "icons/svg/ban.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 289
+  },
+  {
+    "type": "icon-png",
+    "name": "ban",
+    "file": "icons/png/ban.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 3027
+  },
+  {
+    "type": "icon-svg",
+    "name": "kick",
+    "file": "icons/svg/kick.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 286
+  },
+  {
+    "type": "icon-png",
+    "name": "kick",
+    "file": "icons/png/kick.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 1026
+  },
+  {
+    "type": "icon-svg",
+    "name": "shield",
+    "file": "icons/svg/shield.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 286
+  },
+  {
+    "type": "icon-png",
+    "name": "shield",
+    "file": "icons/png/shield.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 2131
+  },
+  {
+    "type": "icon-svg",
+    "name": "security",
+    "file": "icons/svg/security.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 309
+  },
+  {
+    "type": "icon-png",
+    "name": "security",
+    "file": "icons/png/security.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 1299
+  },
+  {
+    "type": "icon-svg",
+    "name": "verification",
+    "file": "icons/svg/verification.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 311
+  },
+  {
+    "type": "icon-png",
+    "name": "verification",
+    "file": "icons/png/verification.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 2525
+  },
+  {
+    "type": "icon-svg",
+    "name": "raid",
+    "file": "icons/svg/raid.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 427
+  },
+  {
+    "type": "icon-png",
+    "name": "raid",
+    "file": "icons/png/raid.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 2768
+  },
+  {
+    "type": "icon-svg",
+    "name": "logs",
+    "file": "icons/svg/logs.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 309
+  },
+  {
+    "type": "icon-png",
+    "name": "logs",
+    "file": "icons/png/logs.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 988
+  },
+  {
+    "type": "icon-svg",
+    "name": "ticket",
+    "file": "icons/svg/ticket.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 334
+  },
+  {
+    "type": "icon-png",
+    "name": "ticket",
+    "file": "icons/png/ticket.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 1570
+  },
+  {
+    "type": "icon-svg",
+    "name": "suggestion",
+    "file": "icons/svg/suggestion.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 356
+  },
+  {
+    "type": "icon-png",
+    "name": "suggestion",
+    "file": "icons/png/suggestion.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 2391
+  },
+  {
+    "type": "icon-svg",
+    "name": "poll",
+    "file": "icons/svg/poll.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 291
+  },
+  {
+    "type": "icon-png",
+    "name": "poll",
+    "file": "icons/png/poll.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 788
+  },
+  {
+    "type": "icon-svg",
+    "name": "giveaway",
+    "file": "icons/svg/giveaway.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 327
+  },
+  {
+    "type": "icon-png",
+    "name": "giveaway",
+    "file": "icons/png/giveaway.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 2626
+  },
+  {
+    "type": "icon-svg",
+    "name": "starboard",
+    "file": "icons/svg/starboard.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 336
+  },
+  {
+    "type": "icon-png",
+    "name": "starboard",
+    "file": "icons/png/starboard.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 2041
+  },
+  {
+    "type": "icon-svg",
+    "name": "analytics",
+    "file": "icons/svg/analytics.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 284
+  },
+  {
+    "type": "icon-png",
+    "name": "analytics",
+    "file": "icons/png/analytics.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 1567
+  },
+  {
+    "type": "icon-svg",
+    "name": "settings",
+    "file": "icons/svg/settings.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 361
+  },
+  {
+    "type": "icon-png",
+    "name": "settings",
+    "file": "icons/png/settings.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 2635
+  },
+  {
+    "type": "icon-svg",
+    "name": "music",
+    "file": "icons/svg/music.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 338
+  },
+  {
+    "type": "icon-png",
+    "name": "music",
+    "file": "icons/png/music.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 1922
+  },
+  {
+    "type": "icon-svg",
+    "name": "play",
+    "file": "icons/svg/play.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 255
+  },
+  {
+    "type": "icon-png",
+    "name": "play",
+    "file": "icons/png/play.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 743
+  },
+  {
+    "type": "icon-svg",
+    "name": "queue",
+    "file": "icons/svg/queue.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 325
+  },
+  {
+    "type": "icon-png",
+    "name": "queue",
+    "file": "icons/png/queue.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 1031
+  },
+  {
+    "type": "icon-svg",
+    "name": "games",
+    "file": "icons/svg/games.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 358
+  },
+  {
+    "type": "icon-png",
+    "name": "games",
+    "file": "icons/png/games.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 906
+  },
+  {
+    "type": "icon-svg",
+    "name": "navigation",
+    "file": "icons/svg/navigation.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 294
+  },
+  {
+    "type": "icon-png",
+    "name": "navigation",
+    "file": "icons/png/navigation.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 3634
+  },
+  {
+    "type": "icon-svg",
+    "name": "crown",
+    "file": "icons/svg/crown.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 268
+  },
+  {
+    "type": "icon-png",
+    "name": "crown",
+    "file": "icons/png/crown.png",
+    "width": 96,
+    "height": 96,
+    "bytes": 1153
+  },
+  {
+    "type": "banner",
+    "name": "profile",
+    "file": "banners/profile.png",
+    "width": 3000,
+    "height": 1000,
+    "bytes": 811224
+  },
+  {
+    "type": "banner",
+    "name": "economy",
+    "file": "banners/economy.png",
+    "width": 3000,
+    "height": 1000,
+    "bytes": 911184
+  },
+  {
+    "type": "banner",
+    "name": "shop",
+    "file": "banners/shop.png",
+    "width": 3000,
+    "height": 1000,
+    "bytes": 779761
+  },
+  {
+    "type": "banner",
+    "name": "achievements",
+    "file": "banners/achievements.png",
+    "width": 3000,
+    "height": 1000,
+    "bytes": 764255
+  },
+  {
+    "type": "banner",
+    "name": "missions",
+    "file": "banners/missions.png",
+    "width": 3000,
+    "height": 1000,
+    "bytes": 812290
+  },
+  {
+    "type": "banner",
+    "name": "moderation",
+    "file": "banners/moderation.png",
+    "width": 3000,
+    "height": 1000,
+    "bytes": 910559
+  },
+  {
+    "type": "banner",
+    "name": "protection",
+    "file": "banners/protection.png",
+    "width": 3000,
+    "height": 1000,
+    "bytes": 746264
+  },
+  {
+    "type": "banner",
+    "name": "music",
+    "file": "banners/music.png",
+    "width": 3000,
+    "height": 1000,
+    "bytes": 789853
+  },
+  {
+    "type": "banner",
+    "name": "games",
+    "file": "banners/games.png",
+    "width": 3000,
+    "height": 1000,
+    "bytes": 748730
+  },
+  {
+    "type": "banner",
+    "name": "server",
+    "file": "banners/server.png",
+    "width": 3000,
+    "height": 1000,
+    "bytes": 877805
+  },
+  {
+    "type": "banner",
+    "name": "bank",
+    "file": "banners/bank.png",
+    "width": 3000,
+    "height": 1000,
+    "bytes": 820765
+  },
+  {
+    "type": "banner",
+    "name": "investments",
+    "file": "banners/investments.png",
+    "width": 3000,
+    "height": 1000,
+    "bytes": 894403
+  },
+  {
+    "type": "banner",
+    "name": "social",
+    "file": "banners/social.png",
+    "width": 3000,
+    "height": 1000,
+    "bytes": 731480
+  },
+  {
+    "type": "banner",
+    "name": "levels",
+    "file": "banners/levels.png",
+    "width": 3000,
+    "height": 1000,
+    "bytes": 930052
+  },
+  {
+    "type": "banner",
+    "name": "leaderboard",
+    "file": "banners/leaderboard.png",
+    "width": 3000,
+    "height": 1000,
+    "bytes": 740259
+  },
+  {
+    "type": "banner",
+    "name": "tickets",
+    "file": "banners/tickets.png",
+    "width": 3000,
+    "height": 1000,
+    "bytes": 756337
+  },
+  {
+    "type": "banner",
+    "name": "suggestions",
+    "file": "banners/suggestions.png",
+    "width": 3000,
+    "height": 1000,
+    "bytes": 795612
+  },
+  {
+    "type": "banner",
+    "name": "statistics",
+    "file": "banners/statistics.png",
+    "width": 3000,
+    "height": 1000,
+    "bytes": 835359
+  },
+  {
+    "type": "banner",
+    "name": "giveaway",
+    "file": "banners/giveaway.png",
+    "width": 3000,
+    "height": 1000,
+    "bytes": 757203
+  },
+  {
+    "type": "banner",
+    "name": "help",
+    "file": "banners/help.png",
+    "width": 3000,
+    "height": 1000,
+    "bytes": 755080
+  }
+]
