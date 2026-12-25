@@ -1,0 +1,13 @@
+services:
+  loayx:
+    build: .
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      DATABASE_PATH: /app/data/loayx.sqlite
+    volumes:
+      - loayx-data:/app/data
+
+volumes:
+  loayx-data:

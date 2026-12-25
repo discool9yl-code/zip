@@ -1,0 +1,653 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LOAYX · Brand Asset Gallery</title>
+<style>
+  * { box-sizing:border-box; }
+  body { margin:0; background:#09070D; color:#fff;
+    font-family:'Noto Kufi Arabic','Noto Naskh Arabic',system-ui,sans-serif; }
+  body::before { content:''; position:fixed; inset:0; pointer-events:none;
+    background:radial-gradient(900px 420px at 12% -10%, #B15EFF55, transparent 60%), radial-gradient(700px 380px at 100% 0%, #D9B8FF22, transparent 55%), radial-gradient(600px 500px at 50% 130%, #803DD133, transparent 60%); }
+  header { position:relative; padding:44px 40px 12px; }
+  header h1 { margin:0; color:#EAD6FF; font-size:30px; }
+  header p { color:#81778D; margin:8px 0 0; font-size:14px; }
+  nav { position:relative; padding:14px 40px; display:flex; gap:8px; flex-wrap:wrap; }
+  nav button { background:#1B1226; color:#D9B8FF; border:1px solid #4A2A6E; border-radius:999px;
+    padding:7px 16px; font-size:13px; cursor:pointer; font-family:inherit; }
+  nav button.active { background:#B15EFF; border-color:#B15EFF; color:#140A20; font-weight:700; }
+  section { position:relative; padding:22px 40px; }
+  section h2 { font-size:18px; color:#C9BFD6; font-weight:600; margin:0 0 16px;
+    border-inline-start:3px solid #803DD1; padding-inline-start:12px; }
+  section h2 .count { color:#B15EFF; font-size:14px; margin-inline-start:6px; }
+  .grid { display:grid; gap:16px; }
+  .grid.emoji { grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); }
+  .grid.icon { grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); }
+  .grid.banner { grid-template-columns:repeat(auto-fill,minmax(420px,1fr)); }
+  .asset { margin:0; background:#171020; border:1px solid rgba(183,122,255,.16);
+    border-radius:14px; overflow:hidden; transition:border-color .15s; }
+  .asset:hover { border-color:rgba(183,122,255,.45); }
+  .thumb { display:flex; align-items:center; justify-content:center; padding:18px; min-height:150px;
+    background-image:linear-gradient(45deg,#1d1428 25%,transparent 25%),linear-gradient(-45deg,#1d1428 25%,transparent 25%),
+      linear-gradient(45deg,transparent 75%,#1d1428 75%),linear-gradient(-45deg,transparent 75%,#1d1428 75%);
+    background-size:18px 18px; background-position:0 0,0 9px,9px -9px,-9px 0; }
+  .thumb img { max-width:100%; height:auto; }
+  .grid.emoji .thumb img { width:96px; height:96px; }
+  .grid.icon .thumb img { width:64px; height:64px; }
+  .grid.banner .thumb { padding:0; min-height:0; }
+  .grid.banner .thumb img { width:100%; display:block; }
+  figcaption { padding:10px 12px; display:flex; flex-direction:column; gap:3px; }
+  figcaption b { font-size:11.5px; color:#D9B8FF; word-break:break-all; font-weight:600; }
+  figcaption span { font-size:11px; color:#81778D; direction:ltr; text-align:right; }
+  footer { position:relative; padding:30px 40px 40px; color:#5E5568; font-size:12px; }
+  .hidden { display:none; }
+  @media (max-width:600px) {
+    header, nav, section, footer { padding-left:18px; padding-right:18px; }
+    .grid.banner { grid-template-columns:1fr; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>✦ LOAYX · Brand Asset Gallery</h1>
+  <p>Your Social Universe · 264 files · 81 emojis · 41 icons · 20 banners</p>
+</header>
+<nav>
+  <button data-filter="all" class="active">الكل · All</button>
+  <button data-filter="emoji">الإيموجيات · Emojis</button>
+  <button data-filter="icon">الأيقونات · Icons</button>
+  <button data-filter="banner">البنرات · Banners</button>
+</nav>
+<section id="emoji">
+  <h2>Custom Emojis · الإيموجيات <span class="count">81</span></h2>
+  <div class="grid emoji"><figure class="asset" data-type="emoji" data-name="xp">
+  <div class="thumb "><img src="../emojis/xp.png" alt="xp"></div>
+  <figcaption><b>emojis/xp.png</b><span>128 × 128 · 2 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="level">
+  <div class="thumb "><img src="../emojis/level.png" alt="level"></div>
+  <figcaption><b>emojis/level.png</b><span>128 × 128 · 10 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="coins">
+  <div class="thumb "><img src="../emojis/coins.png" alt="coins"></div>
+  <figcaption><b>emojis/coins.png</b><span>128 × 128 · 14 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="loayxcoin">
+  <div class="thumb "><img src="../emojis/loayxcoin.png" alt="loayxcoin"></div>
+  <figcaption><b>emojis/loayxcoin.png</b><span>128 × 128 · 21 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="wallet">
+  <div class="thumb "><img src="../emojis/wallet.png" alt="wallet"></div>
+  <figcaption><b>emojis/wallet.png</b><span>128 × 128 · 14 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="shop">
+  <div class="thumb "><img src="../emojis/shop.png" alt="shop"></div>
+  <figcaption><b>emojis/shop.png</b><span>128 × 128 · 14 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="inventory">
+  <div class="thumb "><img src="../emojis/inventory.png" alt="inventory"></div>
+  <figcaption><b>emojis/inventory.png</b><span>128 × 128 · 13 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="profile">
+  <div class="thumb "><img src="../emojis/profile.png" alt="profile"></div>
+  <figcaption><b>emojis/profile.png</b><span>128 × 128 · 14 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="rank">
+  <div class="thumb "><img src="../emojis/rank.png" alt="rank"></div>
+  <figcaption><b>emojis/rank.png</b><span>128 × 128 · 14 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="badge">
+  <div class="thumb "><img src="../emojis/badge.png" alt="badge"></div>
+  <figcaption><b>emojis/badge.png</b><span>128 × 128 · 14 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="achievement">
+  <div class="thumb "><img src="../emojis/achievement.png" alt="achievement"></div>
+  <figcaption><b>emojis/achievement.png</b><span>128 × 128 · 14 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="mission">
+  <div class="thumb "><img src="../emojis/mission.png" alt="mission"></div>
+  <figcaption><b>emojis/mission.png</b><span>128 × 128 · 13 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="season">
+  <div class="thumb "><img src="../emojis/season.png" alt="season"></div>
+  <figcaption><b>emojis/season.png</b><span>128 × 128 · 14 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="gift">
+  <div class="thumb "><img src="../emojis/gift.png" alt="gift"></div>
+  <figcaption><b>emojis/gift.png</b><span>128 × 128 · 15 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="ticket">
+  <div class="thumb "><img src="../emojis/ticket.png" alt="ticket"></div>
+  <figcaption><b>emojis/ticket.png</b><span>128 × 128 · 11 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="suggestion">
+  <div class="thumb "><img src="../emojis/suggestion.png" alt="suggestion"></div>
+  <figcaption><b>emojis/suggestion.png</b><span>128 × 128 · 15 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="poll">
+  <div class="thumb "><img src="../emojis/poll.png" alt="poll"></div>
+  <figcaption><b>emojis/poll.png</b><span>128 × 128 · 13 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="shield">
+  <div class="thumb "><img src="../emojis/shield.png" alt="shield"></div>
+  <figcaption><b>emojis/shield.png</b><span>128 × 128 · 16 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="security">
+  <div class="thumb "><img src="../emojis/security.png" alt="security"></div>
+  <figcaption><b>emojis/security.png</b><span>128 × 128 · 11 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="moderator">
+  <div class="thumb "><img src="../emojis/moderator.png" alt="moderator"></div>
+  <figcaption><b>emojis/moderator.png</b><span>128 × 128 · 14 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="admin">
+  <div class="thumb "><img src="../emojis/admin.png" alt="admin"></div>
+  <figcaption><b>emojis/admin.png</b><span>128 × 128 · 19 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="music">
+  <div class="thumb "><img src="../emojis/music.png" alt="music"></div>
+  <figcaption><b>emojis/music.png</b><span>128 × 128 · 15 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="play">
+  <div class="thumb "><img src="../emojis/play.png" alt="play"></div>
+  <figcaption><b>emojis/play.png</b><span>128 × 128 · 2 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="pause">
+  <div class="thumb "><img src="../emojis/pause.png" alt="pause"></div>
+  <figcaption><b>emojis/pause.png</b><span>128 × 128 · 2 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="skip">
+  <div class="thumb "><img src="../emojis/skip.png" alt="skip"></div>
+  <figcaption><b>emojis/skip.png</b><span>128 × 128 · 3 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="queue">
+  <div class="thumb "><img src="../emojis/queue.png" alt="queue"></div>
+  <figcaption><b>emojis/queue.png</b><span>128 × 128 · 10 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="crown">
+  <div class="thumb "><img src="../emojis/crown.png" alt="crown"></div>
+  <figcaption><b>emojis/crown.png</b><span>128 × 128 · 3 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="star">
+  <div class="thumb "><img src="../emojis/star.png" alt="star"></div>
+  <figcaption><b>emojis/star.png</b><span>128 × 128 · 4 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="heart">
+  <div class="thumb "><img src="../emojis/heart.png" alt="heart"></div>
+  <figcaption><b>emojis/heart.png</b><span>128 × 128 · 4 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="trophy">
+  <div class="thumb "><img src="../emojis/trophy.png" alt="trophy"></div>
+  <figcaption><b>emojis/trophy.png</b><span>128 × 128 · 16 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="loading">
+  <div class="thumb "><img src="../emojis/loading.png" alt="loading"></div>
+  <figcaption><b>emojis/loading.png</b><span>128 × 128 · 17 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="success">
+  <div class="thumb "><img src="../emojis/success.png" alt="success"></div>
+  <figcaption><b>emojis/success.png</b><span>128 × 128 · 18 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="error">
+  <div class="thumb "><img src="../emojis/error.png" alt="error"></div>
+  <figcaption><b>emojis/error.png</b><span>128 × 128 · 18 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="warning">
+  <div class="thumb "><img src="../emojis/warning.png" alt="warning"></div>
+  <figcaption><b>emojis/warning.png</b><span>128 × 128 · 13 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="search">
+  <div class="thumb "><img src="../emojis/search.png" alt="search"></div>
+  <figcaption><b>emojis/search.png</b><span>128 × 128 · 15 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="clock">
+  <div class="thumb "><img src="../emojis/clock.png" alt="clock"></div>
+  <figcaption><b>emojis/clock.png</b><span>128 × 128 · 18 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="globe">
+  <div class="thumb "><img src="../emojis/globe.png" alt="globe"></div>
+  <figcaption><b>emojis/globe.png</b><span>128 × 128 · 18 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="refresh">
+  <div class="thumb "><img src="../emojis/refresh.png" alt="refresh"></div>
+  <figcaption><b>emojis/refresh.png</b><span>128 × 128 · 17 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="book">
+  <div class="thumb "><img src="../emojis/book.png" alt="book"></div>
+  <figcaption><b>emojis/book.png</b><span>128 × 128 · 14 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="sparkle">
+  <div class="thumb "><img src="../emojis/sparkle.png" alt="sparkle"></div>
+  <figcaption><b>emojis/sparkle.png</b><span>128 × 128 · 2 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="gem">
+  <div class="thumb "><img src="../emojis/gem.png" alt="gem"></div>
+  <figcaption><b>emojis/gem.png</b><span>128 × 128 · 15 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="info">
+  <div class="thumb "><img src="../emojis/info.png" alt="info"></div>
+  <figcaption><b>emojis/info.png</b><span>128 × 128 · 18 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="online">
+  <div class="thumb "><img src="../emojis/online.png" alt="online"></div>
+  <figcaption><b>emojis/online.png</b><span>128 × 128 · 17 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="offline">
+  <div class="thumb "><img src="../emojis/offline.png" alt="offline"></div>
+  <figcaption><b>emojis/offline.png</b><span>128 × 128 · 19 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="verified">
+  <div class="thumb "><img src="../emojis/verified.png" alt="verified"></div>
+  <figcaption><b>emojis/verified.png</b><span>128 × 128 · 19 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="bank">
+  <div class="thumb "><img src="../emojis/bank.png" alt="bank"></div>
+  <figcaption><b>emojis/bank.png</b><span>128 × 128 · 14 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="deposit">
+  <div class="thumb "><img src="../emojis/deposit.png" alt="deposit"></div>
+  <figcaption><b>emojis/deposit.png</b><span>128 × 128 · 13 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="withdraw">
+  <div class="thumb "><img src="../emojis/withdraw.png" alt="withdraw"></div>
+  <figcaption><b>emojis/withdraw.png</b><span>128 × 128 · 13 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="transfer">
+  <div class="thumb "><img src="../emojis/transfer.png" alt="transfer"></div>
+  <figcaption><b>emojis/transfer.png</b><span>128 × 128 · 13 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="investment">
+  <div class="thumb "><img src="../emojis/investment.png" alt="investment"></div>
+  <figcaption><b>emojis/investment.png</b><span>128 × 128 · 12 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="profit">
+  <div class="thumb "><img src="../emojis/profit.png" alt="profit"></div>
+  <figcaption><b>emojis/profit.png</b><span>128 × 128 · 11 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="loss">
+  <div class="thumb "><img src="../emojis/loss.png" alt="loss"></div>
+  <figcaption><b>emojis/loss.png</b><span>128 × 128 · 11 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="property">
+  <div class="thumb "><img src="../emojis/property.png" alt="property"></div>
+  <figcaption><b>emojis/property.png</b><span>128 × 128 · 15 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="business">
+  <div class="thumb "><img src="../emojis/business.png" alt="business"></div>
+  <figcaption><b>emojis/business.png</b><span>128 × 128 · 16 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="stop">
+  <div class="thumb "><img src="../emojis/stop.png" alt="stop"></div>
+  <figcaption><b>emojis/stop.png</b><span>128 × 128 · 12 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="previous">
+  <div class="thumb "><img src="../emojis/previous.png" alt="previous"></div>
+  <figcaption><b>emojis/previous.png</b><span>128 × 128 · 2 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="volume">
+  <div class="thumb "><img src="../emojis/volume.png" alt="volume"></div>
+  <figcaption><b>emojis/volume.png</b><span>128 × 128 · 15 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="shuffle">
+  <div class="thumb "><img src="../emojis/shuffle.png" alt="shuffle"></div>
+  <figcaption><b>emojis/shuffle.png</b><span>128 × 128 · 18 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="repeat">
+  <div class="thumb "><img src="../emojis/repeat.png" alt="repeat"></div>
+  <figcaption><b>emojis/repeat.png</b><span>128 × 128 · 18 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="nowplaying">
+  <div class="thumb "><img src="../emojis/nowplaying.png" alt="nowplaying"></div>
+  <figcaption><b>emojis/nowplaying.png</b><span>128 × 128 · 18 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="flags">
+  <div class="thumb "><img src="../emojis/flags.png" alt="flags"></div>
+  <figcaption><b>emojis/flags.png</b><span>128 × 128 · 11 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="xo">
+  <div class="thumb "><img src="../emojis/xo.png" alt="xo"></div>
+  <figcaption><b>emojis/xo.png</b><span>128 × 128 · 12 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="winner">
+  <div class="thumb "><img src="../emojis/winner.png" alt="winner"></div>
+  <figcaption><b>emojis/winner.png</b><span>128 × 128 · 15 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="timer">
+  <div class="thumb "><img src="../emojis/timer.png" alt="timer"></div>
+  <figcaption><b>emojis/timer.png</b><span>128 × 128 · 15 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="correct">
+  <div class="thumb "><img src="../emojis/correct.png" alt="correct"></div>
+  <figcaption><b>emojis/correct.png</b><span>128 × 128 · 18 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="wrong">
+  <div class="thumb "><img src="../emojis/wrong.png" alt="wrong"></div>
+  <figcaption><b>emojis/wrong.png</b><span>128 × 128 · 17 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="score">
+  <div class="thumb "><img src="../emojis/score.png" alt="score"></div>
+  <figcaption><b>emojis/score.png</b><span>128 × 128 · 19 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="friends">
+  <div class="thumb "><img src="../emojis/friends.png" alt="friends"></div>
+  <figcaption><b>emojis/friends.png</b><span>128 × 128 · 19 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="reputation">
+  <div class="thumb "><img src="../emojis/reputation.png" alt="reputation"></div>
+  <figcaption><b>emojis/reputation.png</b><span>128 × 128 · 18 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="participants">
+  <div class="thumb "><img src="../emojis/participants.png" alt="participants"></div>
+  <figcaption><b>emojis/participants.png</b><span>128 × 128 · 17 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="ban">
+  <div class="thumb "><img src="../emojis/ban.png" alt="ban"></div>
+  <figcaption><b>emojis/ban.png</b><span>128 × 128 · 19 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="kick">
+  <div class="thumb "><img src="../emojis/kick.png" alt="kick"></div>
+  <figcaption><b>emojis/kick.png</b><span>128 × 128 · 12 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="mute">
+  <div class="thumb "><img src="../emojis/mute.png" alt="mute"></div>
+  <figcaption><b>emojis/mute.png</b><span>128 × 128 · 18 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="warn">
+  <div class="thumb "><img src="../emojis/warn.png" alt="warn"></div>
+  <figcaption><b>emojis/warn.png</b><span>128 × 128 · 13 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="protection">
+  <div class="thumb "><img src="../emojis/protection.png" alt="protection"></div>
+  <figcaption><b>emojis/protection.png</b><span>128 × 128 · 17 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="logs">
+  <div class="thumb "><img src="../emojis/logs.png" alt="logs"></div>
+  <figcaption><b>emojis/logs.png</b><span>128 × 128 · 13 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="settings">
+  <div class="thumb "><img src="../emojis/settings.png" alt="settings"></div>
+  <figcaption><b>emojis/settings.png</b><span>128 × 128 · 19 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="sysadmin">
+  <div class="thumb "><img src="../emojis/sysadmin.png" alt="sysadmin"></div>
+  <figcaption><b>emojis/sysadmin.png</b><span>128 × 128 · 17 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="preferences">
+  <div class="thumb "><img src="../emojis/preferences.png" alt="preferences"></div>
+  <figcaption><b>emojis/preferences.png</b><span>128 × 128 · 14 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="serveradmin">
+  <div class="thumb "><img src="../emojis/serveradmin.png" alt="serveradmin"></div>
+  <figcaption><b>emojis/serveradmin.png</b><span>128 × 128 · 16 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="emoji" data-name="toolbox">
+  <div class="thumb "><img src="../emojis/toolbox.png" alt="toolbox"></div>
+  <figcaption><b>emojis/toolbox.png</b><span>128 × 128 · 14 KB</span></figcaption>
+</figure></div>
+</section>
+<section id="icon">
+  <h2>Custom Icons · الأيقونات <span class="count">41</span></h2>
+  <div class="grid icon"><figure class="asset" data-type="icon-svg" data-name="home">
+  <div class="thumb "><img src="../icons/svg/home.svg" alt="home"></div>
+  <figcaption><b>icons/svg/home.svg + icons/png/home.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="profile">
+  <div class="thumb "><img src="../icons/svg/profile.svg" alt="profile"></div>
+  <figcaption><b>icons/svg/profile.svg + icons/png/profile.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="rank">
+  <div class="thumb "><img src="../icons/svg/rank.svg" alt="rank"></div>
+  <figcaption><b>icons/svg/rank.svg + icons/png/rank.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="xp">
+  <div class="thumb "><img src="../icons/svg/xp.svg" alt="xp"></div>
+  <figcaption><b>icons/svg/xp.svg + icons/png/xp.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="level">
+  <div class="thumb "><img src="../icons/svg/level.svg" alt="level"></div>
+  <figcaption><b>icons/svg/level.svg + icons/png/level.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="coins">
+  <div class="thumb "><img src="../icons/svg/coins.svg" alt="coins"></div>
+  <figcaption><b>icons/svg/coins.svg + icons/png/coins.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="loayxcoin">
+  <div class="thumb "><img src="../icons/svg/loayxcoin.svg" alt="loayxcoin"></div>
+  <figcaption><b>icons/svg/loayxcoin.svg + icons/png/loayxcoin.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="wallet">
+  <div class="thumb "><img src="../icons/svg/wallet.svg" alt="wallet"></div>
+  <figcaption><b>icons/svg/wallet.svg + icons/png/wallet.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="bank">
+  <div class="thumb "><img src="../icons/svg/bank.svg" alt="bank"></div>
+  <figcaption><b>icons/svg/bank.svg + icons/png/bank.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="shop">
+  <div class="thumb "><img src="../icons/svg/shop.svg" alt="shop"></div>
+  <figcaption><b>icons/svg/shop.svg + icons/png/shop.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="inventory">
+  <div class="thumb "><img src="../icons/svg/inventory.svg" alt="inventory"></div>
+  <figcaption><b>icons/svg/inventory.svg + icons/png/inventory.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="gift">
+  <div class="thumb "><img src="../icons/svg/gift.svg" alt="gift"></div>
+  <figcaption><b>icons/svg/gift.svg + icons/png/gift.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="trade">
+  <div class="thumb "><img src="../icons/svg/trade.svg" alt="trade"></div>
+  <figcaption><b>icons/svg/trade.svg + icons/png/trade.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="badge">
+  <div class="thumb "><img src="../icons/svg/badge.svg" alt="badge"></div>
+  <figcaption><b>icons/svg/badge.svg + icons/png/badge.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="achievement">
+  <div class="thumb "><img src="../icons/svg/achievement.svg" alt="achievement"></div>
+  <figcaption><b>icons/svg/achievement.svg + icons/png/achievement.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="mission">
+  <div class="thumb "><img src="../icons/svg/mission.svg" alt="mission"></div>
+  <figcaption><b>icons/svg/mission.svg + icons/png/mission.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="season">
+  <div class="thumb "><img src="../icons/svg/season.svg" alt="season"></div>
+  <figcaption><b>icons/svg/season.svg + icons/png/season.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="leaderboard">
+  <div class="thumb "><img src="../icons/svg/leaderboard.svg" alt="leaderboard"></div>
+  <figcaption><b>icons/svg/leaderboard.svg + icons/png/leaderboard.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="moderation">
+  <div class="thumb "><img src="../icons/svg/moderation.svg" alt="moderation"></div>
+  <figcaption><b>icons/svg/moderation.svg + icons/png/moderation.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="warn">
+  <div class="thumb "><img src="../icons/svg/warn.svg" alt="warn"></div>
+  <figcaption><b>icons/svg/warn.svg + icons/png/warn.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="timeout">
+  <div class="thumb "><img src="../icons/svg/timeout.svg" alt="timeout"></div>
+  <figcaption><b>icons/svg/timeout.svg + icons/png/timeout.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="ban">
+  <div class="thumb "><img src="../icons/svg/ban.svg" alt="ban"></div>
+  <figcaption><b>icons/svg/ban.svg + icons/png/ban.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="kick">
+  <div class="thumb "><img src="../icons/svg/kick.svg" alt="kick"></div>
+  <figcaption><b>icons/svg/kick.svg + icons/png/kick.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="shield">
+  <div class="thumb "><img src="../icons/svg/shield.svg" alt="shield"></div>
+  <figcaption><b>icons/svg/shield.svg + icons/png/shield.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="security">
+  <div class="thumb "><img src="../icons/svg/security.svg" alt="security"></div>
+  <figcaption><b>icons/svg/security.svg + icons/png/security.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="verification">
+  <div class="thumb "><img src="../icons/svg/verification.svg" alt="verification"></div>
+  <figcaption><b>icons/svg/verification.svg + icons/png/verification.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="raid">
+  <div class="thumb "><img src="../icons/svg/raid.svg" alt="raid"></div>
+  <figcaption><b>icons/svg/raid.svg + icons/png/raid.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="logs">
+  <div class="thumb "><img src="../icons/svg/logs.svg" alt="logs"></div>
+  <figcaption><b>icons/svg/logs.svg + icons/png/logs.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="ticket">
+  <div class="thumb "><img src="../icons/svg/ticket.svg" alt="ticket"></div>
+  <figcaption><b>icons/svg/ticket.svg + icons/png/ticket.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="suggestion">
+  <div class="thumb "><img src="../icons/svg/suggestion.svg" alt="suggestion"></div>
+  <figcaption><b>icons/svg/suggestion.svg + icons/png/suggestion.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="poll">
+  <div class="thumb "><img src="../icons/svg/poll.svg" alt="poll"></div>
+  <figcaption><b>icons/svg/poll.svg + icons/png/poll.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="giveaway">
+  <div class="thumb "><img src="../icons/svg/giveaway.svg" alt="giveaway"></div>
+  <figcaption><b>icons/svg/giveaway.svg + icons/png/giveaway.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="starboard">
+  <div class="thumb "><img src="../icons/svg/starboard.svg" alt="starboard"></div>
+  <figcaption><b>icons/svg/starboard.svg + icons/png/starboard.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="analytics">
+  <div class="thumb "><img src="../icons/svg/analytics.svg" alt="analytics"></div>
+  <figcaption><b>icons/svg/analytics.svg + icons/png/analytics.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="settings">
+  <div class="thumb "><img src="../icons/svg/settings.svg" alt="settings"></div>
+  <figcaption><b>icons/svg/settings.svg + icons/png/settings.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="music">
+  <div class="thumb "><img src="../icons/svg/music.svg" alt="music"></div>
+  <figcaption><b>icons/svg/music.svg + icons/png/music.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="play">
+  <div class="thumb "><img src="../icons/svg/play.svg" alt="play"></div>
+  <figcaption><b>icons/svg/play.svg + icons/png/play.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="queue">
+  <div class="thumb "><img src="../icons/svg/queue.svg" alt="queue"></div>
+  <figcaption><b>icons/svg/queue.svg + icons/png/queue.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="games">
+  <div class="thumb "><img src="../icons/svg/games.svg" alt="games"></div>
+  <figcaption><b>icons/svg/games.svg + icons/png/games.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="navigation">
+  <div class="thumb "><img src="../icons/svg/navigation.svg" alt="navigation"></div>
+  <figcaption><b>icons/svg/navigation.svg + icons/png/navigation.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="icon-svg" data-name="crown">
+  <div class="thumb "><img src="../icons/svg/crown.svg" alt="crown"></div>
+  <figcaption><b>icons/svg/crown.svg + icons/png/crown.png</b><span>24 × 24 · 0 KB</span></figcaption>
+</figure></div>
+</section>
+<section id="banner">
+  <h2>Custom Banners · البنرات <span class="count">20</span></h2>
+  <div class="grid banner"><figure class="asset" data-type="banner" data-name="profile">
+  <div class="thumb wide"><img src="../banners/profile.png" alt="profile"></div>
+  <figcaption><b>banners/profile.png</b><span>3000 × 1000 · 792 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="banner" data-name="economy">
+  <div class="thumb wide"><img src="../banners/economy.png" alt="economy"></div>
+  <figcaption><b>banners/economy.png</b><span>3000 × 1000 · 890 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="banner" data-name="shop">
+  <div class="thumb wide"><img src="../banners/shop.png" alt="shop"></div>
+  <figcaption><b>banners/shop.png</b><span>3000 × 1000 · 761 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="banner" data-name="achievements">
+  <div class="thumb wide"><img src="../banners/achievements.png" alt="achievements"></div>
+  <figcaption><b>banners/achievements.png</b><span>3000 × 1000 · 746 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="banner" data-name="missions">
+  <div class="thumb wide"><img src="../banners/missions.png" alt="missions"></div>
+  <figcaption><b>banners/missions.png</b><span>3000 × 1000 · 793 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="banner" data-name="moderation">
+  <div class="thumb wide"><img src="../banners/moderation.png" alt="moderation"></div>
+  <figcaption><b>banners/moderation.png</b><span>3000 × 1000 · 889 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="banner" data-name="protection">
+  <div class="thumb wide"><img src="../banners/protection.png" alt="protection"></div>
+  <figcaption><b>banners/protection.png</b><span>3000 × 1000 · 729 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="banner" data-name="music">
+  <div class="thumb wide"><img src="../banners/music.png" alt="music"></div>
+  <figcaption><b>banners/music.png</b><span>3000 × 1000 · 771 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="banner" data-name="games">
+  <div class="thumb wide"><img src="../banners/games.png" alt="games"></div>
+  <figcaption><b>banners/games.png</b><span>3000 × 1000 · 731 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="banner" data-name="server">
+  <div class="thumb wide"><img src="../banners/server.png" alt="server"></div>
+  <figcaption><b>banners/server.png</b><span>3000 × 1000 · 857 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="banner" data-name="bank">
+  <div class="thumb wide"><img src="../banners/bank.png" alt="bank"></div>
+  <figcaption><b>banners/bank.png</b><span>3000 × 1000 · 802 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="banner" data-name="investments">
+  <div class="thumb wide"><img src="../banners/investments.png" alt="investments"></div>
+  <figcaption><b>banners/investments.png</b><span>3000 × 1000 · 873 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="banner" data-name="social">
+  <div class="thumb wide"><img src="../banners/social.png" alt="social"></div>
+  <figcaption><b>banners/social.png</b><span>3000 × 1000 · 714 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="banner" data-name="levels">
+  <div class="thumb wide"><img src="../banners/levels.png" alt="levels"></div>
+  <figcaption><b>banners/levels.png</b><span>3000 × 1000 · 908 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="banner" data-name="leaderboard">
+  <div class="thumb wide"><img src="../banners/leaderboard.png" alt="leaderboard"></div>
+  <figcaption><b>banners/leaderboard.png</b><span>3000 × 1000 · 723 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="banner" data-name="tickets">
+  <div class="thumb wide"><img src="../banners/tickets.png" alt="tickets"></div>
+  <figcaption><b>banners/tickets.png</b><span>3000 × 1000 · 739 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="banner" data-name="suggestions">
+  <div class="thumb wide"><img src="../banners/suggestions.png" alt="suggestions"></div>
+  <figcaption><b>banners/suggestions.png</b><span>3000 × 1000 · 777 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="banner" data-name="statistics">
+  <div class="thumb wide"><img src="../banners/statistics.png" alt="statistics"></div>
+  <figcaption><b>banners/statistics.png</b><span>3000 × 1000 · 816 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="banner" data-name="giveaway">
+  <div class="thumb wide"><img src="../banners/giveaway.png" alt="giveaway"></div>
+  <figcaption><b>banners/giveaway.png</b><span>3000 × 1000 · 739 KB</span></figcaption>
+</figure>
+<figure class="asset" data-type="banner" data-name="help">
+  <div class="thumb wide"><img src="../banners/help.png" alt="help"></div>
+  <figcaption><b>banners/help.png</b><span>3000 × 1000 · 737 KB</span></figcaption>
+</figure></div>
+</section>
+<footer>Generated by scripts/generate-brand-assets.js · vector artwork rasterized with headless Chromium · no AI image generation was used.</footer>
+<script>
+  const buttons = [...document.querySelectorAll('nav button')];
+  for (const button of buttons) {
+    button.addEventListener('click', () => {
+      for (const other of buttons) other.classList.toggle('active', other === button);
+      const filter = button.dataset.filter;
+      for (const section of document.querySelectorAll('section')) {
+        section.classList.toggle('hidden', filter !== 'all' && section.id !== filter);
+      }
+    });
+  }
+</script>
+</body>
+</html>
