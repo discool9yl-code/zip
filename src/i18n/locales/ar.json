@@ -1,0 +1,1339 @@
+{
+  "brand": {
+    "name": "LOAYX",
+    "tagline": "عالمك الاجتماعي",
+    "footer": "LOAYX ✦ عالمك الاجتماعي"
+  },
+  "categories": {
+    "general": "العام",
+    "profile": "حسابي",
+    "economy": "الاقتصاد",
+    "moderation": "الإدارة",
+    "guild": "السيرفر",
+    "utility": "الأدوات",
+    "settings": "الإعدادات",
+    "social": "السوشل",
+    "administration": "التحكم",
+    "protection": "الحماية",
+    "games": "الألعاب",
+    "music": "الموسيقى"
+  },
+  "commands": {
+    "bank": {
+      "description": "بنك LOAYX: الحساب، الأسهم، العقارات، الشركات، التحديات والثروة"
+    },
+    "ping": {
+      "name": "ping",
+      "description": "تحقق من سرعة اتصال البوت"
+    },
+    "help": {
+      "name": "help",
+      "description": "اكتشف كل ما يستطيع LOAYX فعله"
+    },
+    "profile": {
+      "name": "profile",
+      "description": "اعرض ملفك الشخصي في LOAYX"
+    },
+    "language": {
+      "name": "language",
+      "description": "اختر اللغة التي يتحدث بها LOAYX معك"
+    },
+    "ban": {
+      "name": "ban",
+      "description": "احظر عضوًا من السيرفر"
+    },
+    "kick": {
+      "name": "kick",
+      "description": "اطرد عضوًا من السيرفر"
+    },
+    "timeout": {
+      "name": "timeout",
+      "description": "اكتم عضوًا لمدة دقائق"
+    },
+    "warn": {
+      "name": "warn",
+      "description": "أعطِ عضوًا تحذيرًا"
+    },
+    "warnings": {
+      "name": "warnings",
+      "description": "اعرض تحذيرات عضو"
+    },
+    "purge": {
+      "name": "purge",
+      "description": "احذف آخر الرسائل في القناة"
+    },
+    "slowmode": {
+      "name": "slowmode",
+      "description": "حدد ثواني الانتظار بين الرسائل"
+    },
+    "autoreply": {
+      "name": "autoreply",
+      "description": "إدارة الردود التلقائية"
+    },
+    "welcome": {
+      "name": "welcome",
+      "description": "حدد قناة ورسالة الترحيب"
+    },
+    "antilink": {
+      "name": "antilink",
+      "description": "احظر روابط دعوات Discord"
+    },
+    "balance": {
+      "name": "balance",
+      "description": "اعرض رصيدك من العملات"
+    },
+    "daily": {
+      "name": "daily",
+      "description": "استلم عملاتك اليومية"
+    },
+    "coinflip": {
+      "name": "coinflip",
+      "description": "اراهن عملات على وجه أو كتابة"
+    },
+    "dice": {
+      "name": "dice",
+      "description": "ارمِ النرد (1-6)"
+    },
+    "avatar": {
+      "name": "avatar",
+      "description": "اعرض صورة عضو بحجم كامل"
+    },
+    "serverinfo": {
+      "name": "serverinfo",
+      "description": "اعرض معلومات هذا السيرفر"
+    },
+    "rank": {
+      "name": "rank",
+      "description": "اعرض مستواك وخبرتك"
+    },
+    "slots": {
+      "name": "slots",
+      "description": "اراهن عملات على ماكينة الحظ"
+    },
+    "bio": {
+      "name": "bio",
+      "description": "حدد أو امسح نبذتك الشخصية"
+    },
+    "title": {
+      "name": "title",
+      "description": "حدد أو امسح لقبك"
+    },
+    "stats": {
+      "name": "stats",
+      "description": "اعرض إحصائيات نشاط عضو"
+    },
+    "leaderboard": {
+      "name": "leaderboard",
+      "description": "اعرض قائمة الأعلى خبرة"
+    },
+    "achievements": {
+      "name": "achievements",
+      "description": "اعرض إنجازات عضو"
+    },
+    "reputation": {
+      "name": "reputation",
+      "description": "اعرض سمعة عضو"
+    },
+    "deposit": {
+      "name": "deposit",
+      "description": "انقل عملات من محفظتك للبنك"
+    },
+    "withdraw": {
+      "name": "withdraw",
+      "description": "انقل عملات من البنك لمحفظتك"
+    },
+    "pay": {
+      "name": "pay",
+      "description": "أرسل عملات لعضو آخر"
+    },
+    "weekly": {
+      "name": "weekly",
+      "description": "استلم عملاتك الأسبوعية"
+    },
+    "transactions": {
+      "name": "transactions",
+      "description": "اعرض آخر عملياتك المالية"
+    },
+    "richest": {
+      "name": "richest",
+      "description": "اعرض أغنى الأعضاء"
+    },
+    "rep": {
+      "name": "rep",
+      "description": "أعطِ نقطة سمعة لعضو"
+    },
+    "friends": {
+      "name": "friends",
+      "description": "اعرض قائمة أصدقائك"
+    },
+    "friend": {
+      "name": "friend",
+      "description": "إدارة طلبات الصداقة"
+    },
+    "setprefix": {
+      "name": "setprefix",
+      "description": "غيّر بريفكس أوامر السيرفر"
+    },
+    "setlanguage": {
+      "name": "setlanguage",
+      "description": "حدد اللغة الافتراضية للسيرفر"
+    },
+    "settings": {
+      "name": "settings",
+      "description": "اعرض إعدادات LOAYX للسيرفر"
+    },
+    "unban": {
+      "name": "unban",
+      "description": "فك حظر مستخدم بالآيدي"
+    },
+    "softban": {
+      "name": "softban",
+      "description": "حظر ثم فك حظر فوري"
+    },
+    "unmute": {
+      "name": "unmute",
+      "description": "فك كتم عضو"
+    },
+    "clearwarns": {
+      "name": "clearwarns",
+      "description": "مسح كل تحذيرات عضو"
+    },
+    "nick": {
+      "name": "nick",
+      "description": "تغيير أو إعادة اسم عضو"
+    },
+    "role": {
+      "name": "role",
+      "description": "إضافة أو إزالة أو عرض رتب عضو"
+    },
+    "cases": {
+      "name": "cases",
+      "description": "سجل الإدارة لمستخدم"
+    },
+    "move": {
+      "name": "move",
+      "description": "نقل عضو لقناة صوتية"
+    },
+    "disconnect": {
+      "name": "disconnect",
+      "description": "فصل عضو من الصوت"
+    },
+    "deafen": {
+      "name": "deafen",
+      "description": "إسكات عضو صوتيًا"
+    },
+    "undeafen": {
+      "name": "undeafen",
+      "description": "فك إسكات عضو"
+    },
+    "lock": {
+      "name": "lock",
+      "description": "قفل هذه القناة"
+    },
+    "unlock": {
+      "name": "unlock",
+      "description": "فتح هذه القناة"
+    },
+    "cmdconfig": {
+      "name": "cmdconfig",
+      "description": "تفعيل أو تعطيل أو تقييد أمر"
+    },
+    "protection": {
+      "name": "protection",
+      "description": "لوحة حماية السيرفر"
+    },
+    "logs": {
+      "name": "logs",
+      "description": "إعداد سجلات السيرفر"
+    },
+    "speed": {
+      "name": "speed",
+      "description": "اكتب الجملة قبل انتهاء الوقت"
+    },
+    "flags": {
+      "name": "flags",
+      "description": "خمّن الدولة من علمها"
+    },
+    "capitals": {
+      "name": "capitals",
+      "description": "اذكر عاصمة الدولة"
+    },
+    "trivia": {
+      "name": "trivia",
+      "description": "أجب على أسئلة ثقافية"
+    },
+    "riddle": {
+      "name": "riddle",
+      "description": "حل الألغاز"
+    },
+    "emoji": {
+      "name": "emoji",
+      "description": "خمّن العنوان من الإيموجي"
+    },
+    "scramble": {
+      "name": "scramble",
+      "description": "رتّب الكلمة المبعثرة"
+    },
+    "reverse": {
+      "name": "reverse",
+      "description": "اعكس الكلمة"
+    },
+    "math": {
+      "name": "math",
+      "description": "حل سؤال رياضيات"
+    },
+    "xo": {
+      "name": "xo",
+      "description": "تحدَّ عضو في لعبة XO"
+    },
+    "games": {
+      "name": "games",
+      "description": "إحصائياتك وترتيب الألعاب"
+    },
+    "shop": {
+      "name": "shop",
+      "description": "تصفح متجر الألقاب"
+    },
+    "buy": {
+      "name": "buy",
+      "description": "اشترِ عنصرًا من المتجر"
+    },
+    "sell": {
+      "name": "sell",
+      "description": "بِع عنصرًا من حقيبتك"
+    },
+    "inventory": {
+      "name": "inventory",
+      "description": "اعرض حقيبتك"
+    },
+    "use": {
+      "name": "use",
+      "description": "فعّل لقب عنصر"
+    },
+    "gift": {
+      "name": "gift",
+      "description": "أهدِ عنصرًا لعضو آخر"
+    },
+    "trade": {
+      "name": "trade",
+      "description": "بادل العناصر مع الأعضاء"
+    },
+    "giveaway": {
+      "name": "giveaway",
+      "description": "أنشئ سحبًا"
+    },
+    "poll": {
+      "name": "poll",
+      "description": "أنشئ تصويتًا"
+    },
+    "ticket": {
+      "name": "ticket",
+      "description": "إعداد نظام التذاكر"
+    },
+    "suggestconfig": {
+      "name": "suggestconfig",
+      "description": "حدد قناة الاقتراحات"
+    },
+    "suggest": {
+      "name": "suggest",
+      "description": "أرسل اقتراحًا"
+    },
+    "starboard": {
+      "name": "starboard",
+      "description": "إعداد لوحة النجوم"
+    },
+    "autorole": {
+      "name": "autorole",
+      "description": "إدارة الرتب التلقائية والاختيارية"
+    },
+    "analytics": {
+      "name": "analytics",
+      "description": "إحصائيات نشاط السيرفر"
+    },
+    "missions": {
+      "name": "missions",
+      "description": "اعرض مهامك اليومية والأسبوعية والموسمية"
+    },
+    "mission": {
+      "name": "mission",
+      "description": "اعرض مهمة واحدة بالتفصيل"
+    },
+    "claim": {
+      "name": "claim",
+      "description": "استلم مكافآت كل المهام المكتملة"
+    },
+    "season": {
+      "name": "season",
+      "description": "اعرض الموسم الحالي وتذكرة الموسم"
+    },
+    "seasonrank": {
+      "name": "seasonrank",
+      "description": "اعرض ترتيب الموسم الحالي"
+    },
+    "collection": {
+      "name": "collection",
+      "description": "اعرض كل مقتنياتك"
+    },
+    "customize": {
+      "name": "customize",
+      "description": "عاين وأدر تخصيص ملفك الشخصي"
+    },
+    "theme": {
+      "name": "theme",
+      "description": "عاين وطبّق ثيم الملف الشخصي"
+    },
+    "badges": {
+      "name": "badges",
+      "description": "اعرض شاراتك ولقبك المفعّل"
+    },
+    "play": {
+      "name": "play",
+      "description": "شغّل أغنية برابط أو ملف أو نص بحث"
+    },
+    "pause": {
+      "name": "pause",
+      "description": "أوقف الأغنية الحالية مؤقتًا"
+    },
+    "resume": {
+      "name": "resume",
+      "description": "تابع الأغنية المتوقفة"
+    },
+    "previous": {
+      "name": "previous",
+      "description": "شغّل الأغنية السابقة"
+    },
+    "skip": {
+      "name": "skip",
+      "description": "تخطَّ الأغنية الحالية"
+    },
+    "stop": {
+      "name": "stop",
+      "description": "أوقف التشغيل وامسح القائمة"
+    },
+    "queue": {
+      "name": "queue",
+      "description": "اعرض قائمة التشغيل"
+    },
+    "nowplaying": {
+      "name": "nowplaying",
+      "description": "اعرض لوحة الأغنية الحالية"
+    },
+    "volume": {
+      "name": "volume",
+      "description": "اضبط مستوى الصوت (1-100)"
+    },
+    "seek": {
+      "name": "seek",
+      "description": "انتقل لموضع معين في الأغنية"
+    },
+    "loop": {
+      "name": "loop",
+      "description": "بدّل وضع التكرار: إيقاف / أغنية / قائمة"
+    },
+    "shuffle": {
+      "name": "shuffle",
+      "description": "اخلط قائمة التشغيل"
+    },
+    "remove": {
+      "name": "remove",
+      "description": "احذف أغنية من القائمة"
+    },
+    "clear": {
+      "name": "clear",
+      "description": "امسح قائمة التشغيل"
+    },
+    "leave": {
+      "name": "leave",
+      "description": "اخرج من القناة الصوتية"
+    },
+    "join": {
+      "name": "join",
+      "description": "ادخل قناتك الصوتية"
+    },
+    "musicset": {
+      "name": "musicset",
+      "description": "إعدادات الموسيقى للسيرفر"
+    },
+    "stocks": {
+      "name": "stocks",
+      "description": "سوق الأسهم"
+    },
+    "invest": {
+      "name": "invest",
+      "description": "استثمر في الأسهم"
+    },
+    "portfolio": {
+      "name": "portfolio",
+      "description": "محفظة الأسهم"
+    },
+    "buystock": {
+      "name": "buystock",
+      "description": "شراء سهم"
+    },
+    "sellstock": {
+      "name": "sellstock",
+      "description": "بيع سهم"
+    },
+    "blackjack": {
+      "name": "blackjack",
+      "description": "بلاك جاك: العب بأزرار Hit وStand وDouble"
+    },
+    "roulette": {
+      "name": "roulette",
+      "description": "روليت: راهن على أحمر أو أسود أو صفر أو رقم"
+    },
+    "vault": {
+      "name": "vault",
+      "description": "خزنتك المحمية: اعرض الرصيد وأودع واسحب"
+    },
+    "steal": {
+      "name": "steal",
+      "description": "حاول سرقة عضو آخر (تبريد 30 دقيقة)"
+    },
+    "hug": {
+      "name": "hug",
+      "description": "حضن"
+    },
+    "kiss": {
+      "name": "kiss",
+      "description": "بوسة"
+    },
+    "pat": {
+      "name": "pat",
+      "description": "تربيتة"
+    },
+    "wave": {
+      "name": "wave",
+      "description": "تلوح"
+    },
+    "punch": {
+      "name": "punch",
+      "description": "لكمة"
+    },
+    "poke": {
+      "name": "poke",
+      "description": "نكزة"
+    },
+    "slap": {
+      "name": "slap",
+      "description": "كف"
+    },
+    "cuddle": {
+      "name": "cuddle",
+      "description": "ضمة"
+    },
+    "highfive": {
+      "name": "highfive",
+      "description": "كفّ عالي"
+    },
+    "boop": {
+      "name": "boop",
+      "description": "بوپ"
+    },
+    "handhold": {
+      "name": "handhold",
+      "description": "يد بيد"
+    },
+    "dance": {
+      "name": "dance",
+      "description": "رقصة"
+    },
+    "bite": {
+      "name": "bite",
+      "description": "عضة"
+    },
+    "cry": {
+      "name": "cry",
+      "description": "بكاء"
+    },
+    "blush": {
+      "name": "blush",
+      "description": "خجل"
+    },
+    "laugh": {
+      "name": "laugh",
+      "description": "ضحك"
+    },
+    "replay": {
+      "name": "replay",
+      "description": "اعرض أو رد على آخر تفاعل وصلك"
+    },
+    "lick": {
+      "name": "lick",
+      "description": "لحس"
+    },
+    "bonk": {
+      "name": "bonk",
+      "description": "بونك"
+    },
+    "yeet": {
+      "name": "yeet",
+      "description": "ييت"
+    },
+    "squish": {
+      "name": "squish",
+      "description": "عصر"
+    },
+    "stare": {
+      "name": "stare",
+      "description": "تحدّيق"
+    },
+    "facepalm": {
+      "name": "facepalm",
+      "description": "كف على الوجه"
+    },
+    "shrug": {
+      "name": "shrug",
+      "description": "لا أدري"
+    },
+    "faint": {
+      "name": "faint",
+      "description": "إغماء"
+    },
+    "rage": {
+      "name": "rage",
+      "description": "غضب"
+    },
+    "gasp": {
+      "name": "gasp",
+      "description": "شهقة"
+    },
+    "heartbreak": {
+      "name": "heartbreak",
+      "description": "انكسار القلب"
+    },
+    "flirt": {
+      "name": "flirt",
+      "description": "غزل"
+    },
+    "tease": {
+      "name": "tease",
+      "description": "مضايقة"
+    },
+    "wink": {
+      "name": "wink",
+      "description": "غمزة"
+    },
+    "cheer": {
+      "name": "cheer",
+      "description": "تشجيع"
+    },
+    "tickle": {
+      "name": "tickle",
+      "description": "زغزغة"
+    },
+    "filter": {
+      "name": "filter",
+      "description": "غيّر فلتر صوت الأغنية (باس، نايت كور، 8D...)"
+    },
+    "xp": {
+      "name": "xp",
+      "description": "اعرض أو فعّل/اطفي نظام النقاط والليفلات لهالسيرفر (للإدارة)"
+    },
+    "stream": {
+      "name": "stream",
+      "description": "هل يقدر البوت يفتح كاميرا أو شير؟ (حدود ديسكورد)"
+    },
+    "guess": {
+      "name": "guess",
+      "description": "خمّن الرقم السري (1-100) بتلميحات أعلى/أقل"
+    },
+    "wyr": {
+      "name": "wyr",
+      "description": "لو خيروك؟ سؤال تصويت للروم كله"
+    },
+    "chess": {
+      "name": "chess",
+      "description": "العب شطرنج ضد صديق أو البوت (اختيار القطع والوجهة بأزرار)"
+    },
+    "tempvoice": {
+      "name": "tempvoice",
+      "description": "إعداد الرومات الصوتية المؤقتة بلوحة تحكم للمالك"
+    },
+    "staff": {
+      "name": "staff",
+      "description": "طاقم الإدارة: تقديم ونقاط وترقيات وإجازة"
+    },
+    "bomb": {
+      "name": "bomb",
+      "description": "مرر القنبلة قبل تنفجر — اللي معه القنبلة يخسر نقاط"
+    },
+    "wisdom": {
+      "name": "wisdom",
+      "description": "حكمة عشوائية"
+    },
+    "tweet": {
+      "name": "tweet",
+      "description": "تويتة مضحكة عشوائية"
+    },
+    "dashboard": {
+      "name": "dashboard",
+      "description": "رابط لوحة معلومات البوت (للإدارة)"
+    },
+    "mafia": {
+      "name": "mafia",
+      "description": "لعبة مافيا: أدوار سرية، إجراءات ليلية، وتصويت نهاري (4+ لاعبين)"
+    },
+    "chairs": {
+      "name": "chairs",
+      "description": "كراسي موسيقية: اجلس قبل غيرك وإلا تنحذف (3+ لاعبين)"
+    },
+    "outsider": {
+      "name": "outsider",
+      "description": "الغريب عنده كلمة مختلفة — ناقشوا ثم صوّتوا عليه (3+ لاعبين)"
+    },
+    "hide": {
+      "name": "hide",
+      "description": "غميضة: باب مخفي من عشرة، أول من يجده يفوز"
+    },
+    "replica": {
+      "name": "replica",
+      "description": "ريبليكا: كرر التسلسل المتنامي بدقة"
+    },
+    "button": {
+      "name": "button",
+      "description": "لعبة الزر: اضغط أول ما يظهر"
+    },
+    "rps": {
+      "name": "rps",
+      "description": "حجر ورقة مقص ضد البوت"
+    },
+    "joke": {
+      "name": "joke",
+      "description": "نكتة عشوائية"
+    },
+    "ai": {
+      "name": "ai",
+      "description": "اسأل LOAYX سؤالاً (يستخدم مفتاح Anthropic إن وُجد)"
+    },
+    "mahbas": {
+      "name": "mahbas",
+      "description": "لعبة محبس للفرق: خمن الكلمة المخفية بالجملة (5 جولات)"
+    },
+    "voicetest": {
+      "name": "voicetest",
+      "description": "اختبار صوت: البوت يدخل فويسك ويشغّل أغنية تتكرر للتحقق من الصوت"
+    }
+  },
+  "ping": {
+    "title": "حالة الاتصال",
+    "roundtrip": "زمن الاستجابة",
+    "websocket": "الاتصال المباشر",
+    "pauses": "توقفات العملية",
+    "online": "كل الأنظمة تعمل"
+  },
+  "help": {
+    "title": "مركز الأوامر",
+    "subtitle": "كل ما يمكنك فعله الآن",
+    "prefix": "الأوامر تبدأ بـ {prefix}",
+    "footer": "المزيد من المغامرات قادمة.",
+    "emptyCategory": "ما في أوامر بهذا القسم."
+  },
+  "profile": {
+    "title": "الملف الشخصي",
+    "memberSince": "عضو منذ",
+    "language": "اللغة",
+    "userId": "معرّف المستخدم",
+    "level": "المستوى",
+    "refresh": "تحديث",
+    "refreshed": "تم تحديث الملف",
+    "notFound": "لم يتم العثور على هذا المستخدم.",
+    "xp": "الخبرة",
+    "bioTitle": "النبذة",
+    "bioUsage": "الاستخدام: `!bio <النص>` أو `!bio clear`",
+    "bioTooLong": "النبذة يجب أن تكون 200 حرف أو أقل.",
+    "bioSaved": "تم حفظ النبذة:\n> {bio}",
+    "bioCleared": "تم مسح النبذة.",
+    "titleTitle": "اللقب",
+    "titleUsage": "الاستخدام: `!title <النص>` أو `!title clear`",
+    "titleTooLong": "اللقب يجب أن يكون 40 حرف أو أقل.",
+    "titleSaved": "تم حفظ اللقب: **{title}**",
+    "titleCleared": "تم مسح اللقب.",
+    "statsTitle": "الإحصائيات",
+    "messages": "الرسائل",
+    "reputation": "السمعة",
+    "friends": "الأصدقاء",
+    "achievements": "الإنجازات",
+    "leaderboardTitle": "قائمة الخبرة",
+    "leaderboardEmpty": "ما في أحد عنده خبرة بعد.",
+    "seasonLevel": "الموسم"
+  },
+  "language": {
+    "title": "اللغة",
+    "current": "اللغة الحالية",
+    "changed": "تم تغيير اللغة إلى العربية",
+    "usage": "غيّرها بـ {prefix}language en أو {prefix}language ar",
+    "optionEnglish": "English",
+    "optionArabic": "العربية"
+  },
+  "errors": {
+    "title": "حدث خطأ",
+    "generic": "حدث خطأ ما. حاول مرة أخرى.",
+    "notAllowed": "لا يمكنك استخدام هذا الزر.",
+    "missingPermissions": "ما عندك صلاحية لاستخدام هذا الأمر.",
+    "guildOnly": "هذا الأمر يعمل داخل السيرفر فقط.",
+    "unknownCommand": "أمر غير معروف. استخدم `{prefix}help` لعرض كل الأوامر.",
+    "cooldown": "على راحتك. حاول بعد {seconds} ثانية.",
+    "didYouMean": "أمر غير معروف. تقصد `{command}`؟ استخدم `{prefix}help`.",
+    "commandChannel": "هذا الأمر غير مسموح في هذه القناة.",
+    "commandRole": "ما عندك رتبة مسموحة لاستخدام هذا الأمر."
+  },
+  "mod": {
+    "targetNotFound": "ما لقيت العضو. اذكره أو أعطني الآيدي.",
+    "notBannable": "ما بقدر أحظر هذا العضو - تحقق من ترتيب الرتب.",
+    "notKickable": "ما بقدر أطرد هذا العضو - تحقق من ترتيب الرتب.",
+    "banTitle": "تم حظر العضو",
+    "banDone": "تم حظر **{user}**.\n**السبب** · {reason}",
+    "kickTitle": "تم طرد العضو",
+    "kickDone": "تم طرد **{user}**.\n**السبب** · {reason}",
+    "timeoutTitle": "تم كتم العضو",
+    "timeoutDone": "تم كتم **{user}** لمدة {minutes} دقيقة.\n**السبب** · {reason}",
+    "timeoutInvalid": "اكتب عدد دقائق بين 1 و 40320.",
+    "warnTitle": "تم إضافة تحذير",
+    "warnDone": "صار عند **{user}** {count} تحذير.\n**السبب** · {reason}",
+    "warningsTitle": "التحذيرات",
+    "warningsEmpty": "**{user}** ما عنده تحذيرات.",
+    "warningsList": "**{user}** عنده {count} تحذير:",
+    "purgeTitle": "تم حذف الرسائل",
+    "purgeDone": "تم حذف **{count}** رسالة.",
+    "purgeInvalid": "اكتب رقم بين 1 و 100.",
+    "slowmodeTitle": "تم تحديث الوضع البطيء",
+    "slowmodeDone": "الوضع البطيء صار **{seconds}** ثانية.",
+    "slowmodeInvalid": "اكتب رقم بين 0 و 21600.",
+    "userIdInvalid": "اكتب آيدي مستخدم صحيح.",
+    "notBanned": "هذا المستخدم غير محظور.",
+    "unbanTitle": "تم فك الحظر",
+    "unbanDone": "تم فك حظر **{user}**.\n**القضية** · #{case}",
+    "softbanTitle": "تم الطرد مع الحظر",
+    "softbanDone": "تم تطبيق سوفت-بان على **{user}**.\n**القضية** · #{case}",
+    "unmuteTitle": "تم فك الكتم",
+    "unmuteDone": "تم فك كتم **{user}**.\n**القضية** · #{case}",
+    "noWarnings": "هذا المستخدم ما عنده تحذيرات.",
+    "clearwarnsTitle": "تم مسح التحذيرات",
+    "clearwarnsDone": "تم مسح **{count}** تحذير لـ **{user}**.",
+    "notManageable": "ما بقدر أتحكم بهذا العضو (ترتيب الرتب).",
+    "nickTitle": "الاسم المستعار",
+    "nickDone": "اسم **{user}** صار **{nick}**.",
+    "nickReset": "تمت إعادة اسم **{user}**.",
+    "rolesTitle": "رتب {user}",
+    "roleUsage": "الاستخدام: `!role add|remove @عضو @رتبة` أو `!role list @عضو`",
+    "roleMissing": "اذكر الرتبة أيضًا.",
+    "roleHierarchy": "هذه الرتبة أعلى من أعلى رتبة عندي.",
+    "roleTitle": "تم تحديث الرتب",
+    "roleAdded": "أضفت **{role}** لـ **{user}**.",
+    "roleRemoved": "شلت **{role}** من **{user}**.",
+    "noCases": "ما في قضايا إدارة.",
+    "casesTitle": "سجل الإدارة · {user}",
+    "purgeUserMissing": "اذكر المستخدم للمسح.",
+    "purgeNothing": "ما لقيت رسائل مطابقة.",
+    "lockTitle": "تم قفل القناة",
+    "lockDone": "{channel} صارت مقفولة.",
+    "unlockTitle": "تم فتح القناة",
+    "unlockDone": "{channel} صارت مفتوحة.",
+    "voiceMissing": "هذا العضو مو في قناة صوتية.",
+    "channelMissing": "اذكر قناة صوتية.",
+    "moveTitle": "تم نقل العضو",
+    "moveDone": "نقلت **{user}** إلى {channel}.",
+    "disconnectTitle": "تم الفصل",
+    "disconnectDone": "فصلت **{user}** من الصوت.",
+    "deafenTitle": "تم الإسكات",
+    "deafenDone": "تم إسكات **{user}** صوتيًا.",
+    "undeafenTitle": "تم فك الإسكات",
+    "undeafenDone": "تم فك إسكات **{user}**."
+  },
+  "autoreply": {
+    "title": "الردود التلقائية",
+    "usage": "الاستخدام: `!autoreply add <كلمة> | <الرد>`، `!autoreply remove <كلمة>`، `!autoreply list`",
+    "usageAdd": "الاستخدام: `!autoreply add <كلمة> | <الرد>`",
+    "usageRemove": "الاستخدام: `!autoreply remove <كلمة>`",
+    "added": "تم حفظ الرد التلقائي لـ **{trigger}**.",
+    "removed": "تم حذف الرد التلقائي لـ **{trigger}**.",
+    "notFound": "ما في رد تلقائي بهذه الكلمة.",
+    "empty": "ما في ردود تلقائية بعد."
+  },
+  "welcome": {
+    "title": "الترحيب",
+    "usage": "الاستخدام: `!welcome #قناة [رسالة]` أو `!welcome off`.\nالمتغيرات: `{user}`، `{server}`، `{count}`.",
+    "disabled": "تم إيقاف رسائل الترحيب.",
+    "saved": "قناة الترحيب: {channel}\nالرسالة: {message}",
+    "default": "أهلاً {user} في {server}! أنت العضو رقم {count}.",
+    "defaultText": "أهلاً {user} في {server}! أنت العضو رقم {count}.",
+    "cardTitle": "ترحيب"
+  },
+  "antilink": {
+    "title": "حماية الروابط",
+    "usage": "الحماية حاليًا **{state}**. استخدم `!antilink on` أو `!antilink off`.",
+    "enabled": "رح تُحذف روابط الدعوات من الآن.",
+    "disabled": "تم إيقاف حماية الروابط.",
+    "deleted": "{user}، روابط الدعوات ممنوعة هنا."
+  },
+  "economy": {
+    "balanceTitle": "المحفظة",
+    "balance": "عندك **{coins}** عملة.",
+    "dailyTitle": "المكافأة اليومية",
+    "dailyClaimed": "استلمت **{amount}** عملة! رصيدك: **{coins}**.",
+    "dailyAlready": "استلمت مكافأة اليوم من قبل. ارجع بكرا!",
+    "coinflipUsage": "الاستخدام: `!coinflip heads|tails <المبلغ>`",
+    "notEnoughCoins": "ما عندك عملات كافية.",
+    "coinflipTitle": "قلب العملة",
+    "heads": "وجه",
+    "tails": "كتابة",
+    "coinflipWon": "طلعت **{result}** - ربحت **{bet}** عملة! رصيدك: **{coins}**.",
+    "coinflipLost": "طلعت **{result}** - خسرت **{bet}** عملة. رصيدك: **{coins}**.",
+    "diceTitle": "النرد",
+    "diceResult": "طلعت **{value}**.",
+    "slotsUsage": "الاستخدام: `!slots <المبلغ>`",
+    "slotsTitle": "ماكينة الحظ",
+    "slotsWon": "ربحت **{payout}** عملة (x{multiplier})! رصيدك: **{coins}**.",
+    "slotsLost": "خسرت رهانك. رصيدك: **{coins}**.",
+    "wallet": "المحفظة",
+    "bank": "البنك",
+    "total": "المجموع",
+    "amountInvalid": "اكتب مبلغ صحيح (رقم أو `all`).",
+    "notEnoughBank": "ما عندك عملات كافية في البنك.",
+    "depositTitle": "إيداع",
+    "depositDone": "أودعت **{amount}** عملة.\nالمحفظة: **{coins}** · البنك: **{bank}**",
+    "withdrawTitle": "سحب",
+    "withdrawDone": "سحبت **{amount}** عملة.\nالمحفظة: **{coins}** · البنك: **{bank}**",
+    "payTitle": "تحويل",
+    "payDone": "أرسلت **{amount}** عملة لـ **{user}**.\nمحفظتك: **{coins}**",
+    "paySelf": "ما تقدر تدفع لنفسك.",
+    "targetMissing": "اذكر عضو أول.",
+    "weeklyTitle": "المكافأة الأسبوعية",
+    "weeklyClaimed": "استلمت **{amount}** عملة! رصيدك: **{coins}**.",
+    "weeklyAlready": "استلمت مكافأة هذا الأسبوع. ارجع الأسبوع الجاي!",
+    "transactionsTitle": "العمليات المالية",
+    "noTransactions": "ما في عمليات بعد.",
+    "richestTitle": "أغنى الأعضاء",
+    "coins": "عملة"
+  },
+  "utility": {
+    "avatarTitle": "صورة {user}",
+    "serverTitle": "معلومات السيرفر",
+    "members": "الأعضاء",
+    "owner": "المالك",
+    "channels": "القنوات",
+    "roles": "الرتب",
+    "created": "تاريخ الإنشاء"
+  },
+  "levels": {
+    "rankTitle": "المستوى",
+    "level": "المستوى",
+    "xp": "الخبرة",
+    "toNext": "خبرة للمستوى التالي",
+    "levelUpTitle": "مستوى جديد!",
+    "levelUp": "{user} وصل **المستوى {level}**!"
+  },
+  "reputation": {
+    "title": "السمعة",
+    "info": "**{user}** عنده **{reputation}** نقطة سمعة وأعطى **{given}**.",
+    "givenTitle": "تم إعطاء السمعة",
+    "given": "أعطيت نقطة سمعة لـ **{user}**. صار عنده **{reputation}**.",
+    "self": "ما تقدر تعطي سمعة لنفسك.",
+    "cooldown": "أعطيت سمعة اليوم من قبل. حاول بعد {hours} ساعة."
+  },
+  "friends": {
+    "title": "الأصدقاء",
+    "empty": "ما عندك أصدقاء بعد. استخدم `!friend add @عضو`.",
+    "usage": "الاستخدام: `!friend add|accept|decline|remove @عضو` أو `!friend requests`",
+    "requests": "الطلبات الواردة: {list}",
+    "self": "ما تقدر تضيف نفسك.",
+    "already": "إنت صديق له من قبل.",
+    "pending": "هذا العضو أرسل لك طلب - استخدم `!friend accept @عضو`.",
+    "requestSent": "تم إرسال طلب صداقة لـ **{user}**.",
+    "noRequest": "ما في طلب معلّق من هذا العضو.",
+    "accepted": "صرتوا أصدقاء مع **{user}**.",
+    "declined": "تم رفض طلب **{user}**.",
+    "notFriends": "إنت ما صديق لهذا العضو.",
+    "removed": "تم حذف **{user}** من أصدقائك."
+  },
+  "achievements": {
+    "title": "الإنجازات · {user} ({unlocked}/{total})",
+    "unlockedTitle": "إنجاز جديد",
+    "unlocked": "{user} فتح إنجازات جديدة:",
+    "list": {
+      "first_steps": "الخطوات الأولى",
+      "chatterbox": "ثرثار",
+      "level_5": "نجم صاعد",
+      "level_10": "محترف",
+      "first_friend": "أول صديق",
+      "respected": "محترم",
+      "generous": "كريم"
+    }
+  },
+  "administration": {
+    "prefixInvalid": "اكتب بريفكس بدون مسافات (5 أحرف كحد أقصى).",
+    "prefixTitle": "البريفكس",
+    "prefixDone": "بريفكس الأوامر صار `{prefix}`.",
+    "languageInvalid": "اختر واحدة من: {languages}",
+    "languageTitle": "لغة السيرفر",
+    "languageDone": "اللغة الافتراضية للسيرفر صارت `{language}`.",
+    "settingsTitle": "إعدادات السيرفر",
+    "prefixLabel": "البريفكس",
+    "languageLabel": "اللغة",
+    "welcomeLabel": "قناة الترحيب",
+    "antilinkLabel": "حماية الروابط",
+    "commandNotFound": "الأمر غير موجود.",
+    "cmdConfigTitle": "إعدادات الأمر · {command}",
+    "enabledLabel": "مفعّل",
+    "channelsLabel": "القنوات",
+    "rolesLabel": "الرتب",
+    "cmdConfigUsage": "الاستخدام: `!cmdconfig <الأمر> enable|disable|channel add|remove #قناة|role add|remove @رتبة|reset`",
+    "targetMissing": "اذكر الهدف أول (قناة أو رتبة)."
+  },
+  "protection": {
+    "title": "الحماية",
+    "toggleUsage": "الاستخدام: `!protection <الوحدة> on|off`",
+    "toggled": "**{module}** صار **{state}**.",
+    "thresholdInvalid": "اكتب رقم بين 2 و 50.",
+    "thresholdSet": "حدّ الرِيد صار **{threshold}** انضمام بالدقيقة.",
+    "verifyUsage": "الاستخدام: `!protection verify #قناة @رتبة`",
+    "verifyPanelTitle": "التحقق",
+    "verifyPanelText": "اضغط الزر تحت للتحقق والحصول على صلاحية الدخول للسيرفر.",
+    "verifyButton": "تحقق",
+    "verifySetup": "تم إرسال لوحة التحقق إلى {channel} مع الرتبة **{role}**.",
+    "noEvents": "ما في أحداث أمنية بعد.",
+    "threshold": "الحد {threshold}/دقيقة",
+    "recentEvents": "آخر الأحداث الأمنية",
+    "usage": "`!protection antispam|antiraid|antibot on/off` · `!protection threshold <رقم>` · `!protection verify #قناة @رتبة`",
+    "verifyDisabled": "التحقق غير مهيأ.",
+    "alreadyVerified": "إنت متحقق من قبل.",
+    "verifiedTitle": "تم التحقق",
+    "verified": "صار عندك صلاحية الدخول. أهلاً وسهلاً!",
+    "verifyFailed": "ما قدرت أعطيك الرتبة. تحقق من صلاحياتي."
+  },
+  "logs": {
+    "title": "السجلات",
+    "channelSet": "قناة السجلات صارت {channel}.",
+    "eventInvalid": "حدث غير معروف. المتاح: {events}",
+    "enabled": "تم تفعيل السجل لـ **{event}**.",
+    "disabled": "تم إيقاف السجل لـ **{event}**.",
+    "testTitle": "اختبار السجل",
+    "testBody": "إذا تقرأ هذا، السجلات شغالة.",
+    "testSent": "تم إرسال سجل تجريبي.",
+    "channelLabel": "القناة",
+    "eventsLabel": "الأحداث",
+    "usage": "`!logs channel #قناة` · `!logs enable|disable <الحدث>` · `!logs test`"
+  },
+  "games": {
+    "channelBusy": "في لعبة شغالة بهذي القناة. انتظر تخلص.",
+    "timeLimit": "الوقت: {seconds} ثانية",
+    "hint": "تلميح",
+    "correctTitle": "إجابة صحيحة!",
+    "correct": "{user} جاوب **{answer}** · +{points} نقطة · +{reward} عملة",
+    "timeoutTitle": "انتهى الوقت",
+    "timeout": "ما حد جاوب. الإجابة الصحيحة: **{answer}**.",
+    "speedTitle": "سرعة الكتابة",
+    "flagsTitle": "الأعلام",
+    "flagsPrompt": "لأي دولة هذا العلم؟",
+    "capitalsTitle": "العواصم",
+    "capitalsPrompt": "ما هي العاصمة؟",
+    "triviaTitle": "أسئلة ثقافية",
+    "riddlesTitle": "ألغاز",
+    "emojiTitle": "تخمين الإيموجي",
+    "scrambleTitle": "كلمة مبعثرة",
+    "reverseTitle": "كلمة معكوسة",
+    "mathTitle": "رياضيات",
+    "xoTitle": "تحدي XO",
+    "xoInvite": "{challenger} تحدى {opponent} في XO!",
+    "accept": "قبول",
+    "decline": "رفض",
+    "draw": "تعادل!",
+    "winner": "{user} فاز!",
+    "turn": "دور {user}",
+    "rematch": "إعادة",
+    "statsTitle": "الألعاب",
+    "noStats": "ما لعبت ألعاب بعد.",
+    "totalPoints": "مجموع النقاط",
+    "totalWins": "مجموع الفوز",
+    "mine": "إحصائياتي",
+    "weekly": "ترتيب الأسبوع",
+    "global": "الترتيب العام",
+    "points": "نقطة",
+    "expired": "انتهت هذه اللعبة.",
+    "wrongAnswer": "إجابة خاطئة، حاول مرة ثانية.",
+    "notYourTurn": "مو دورك.",
+    "cellTaken": "هذا المربع محجوز.",
+    "challengeSelf": "ما تقدر تتحدى نفسك.",
+    "challengeBot": "ما تقدر تتحدى بوت.",
+    "declined": "تم رفض التحدي."
+  },
+  "shop": {
+    "title": "متجر الألقاب",
+    "footer": "`!buy <المعرّف>` للشراء · `!use <المعرّف>` للتفعيل · `!inventory` لعرض حقيبتك",
+    "buyTitle": "تم الشراء",
+    "buyDone": "اشتريت **{item}** بـ **{price}** عملة. رصيدك: **{coins}**.",
+    "sellTitle": "تم البيع",
+    "sellDone": "بعت **{item}** بـ **{amount}** عملة.",
+    "inventoryTitle": "الحقيبة",
+    "inventoryEmpty": "حقيبتك فاضية. زر `!shop`.",
+    "useTitle": "تم تفعيل اللقب",
+    "useDone": "لقبك في البروفايل صار **{title}**.",
+    "giftTitle": "تم إرسال الهدية",
+    "giftDone": "أهديت **{item}** لـ **{user}**.",
+    "giftSelf": "ما تقدر تهدي نفسك.",
+    "tradeTitle": "التداول",
+    "tradeListTitle": "عروض التداول الواردة",
+    "tradeEmpty": "ما في عروض تداول معلّقة.",
+    "tradeSent": "تم إرسال عرض تداول **#{id}** لـ **{user}** مقابل **{item}**.",
+    "tradeAccepted": "تم قبول التداول: استلمت **{item}**.",
+    "tradeDeclined": "تم رفض التداول.",
+    "tradeMissing": "العرض غير موجود أو منتهي.",
+    "tradeUsage": "الاستخدام: `!trade @عضو <العنصر>` · `!trade list` · `!trade accept <id>` · `!trade decline <id>`",
+    "itemMissing": "العنصر غير موجود. راجع `!shop`.",
+    "notOwned": "ما تملك هذا العنصر."
+  },
+  "server": {
+    "giveawayTitle": "سحب",
+    "giveawayEnded": "انتهى السحب",
+    "prize": "الجائزة",
+    "host": "المنشئ",
+    "winners": "عدد الفائزين",
+    "entries": "المشاركون",
+    "wonBy": "الفائزون",
+    "noWinners": "لا مشاركين",
+    "ends": "ينتهي",
+    "join": "شارك",
+    "leave": "انسحاب",
+    "giveawayUsage": "الاستخدام: `!giveaway <الجائزة> | <المدة 30m/1h/1d> | <عدد الفائزين>`",
+    "giveawayJoined": "تم تسجيلك في السحب!",
+    "giveawayLeft": "تم انسحابك من السحب.",
+    "pollUsage": "الاستخدام: `!poll <السؤال> | <خيار1> | <خيار2> [| 1h]`",
+    "pollEnded": "انتهى التصويت",
+    "totalVotes": "مجموع الأصوات",
+    "endPoll": "إنهاء التصويت",
+    "refresh": "تحديث",
+    "suggestionTitle": "اقتراح",
+    "pending": "قيد المراجعة",
+    "accepted": "مقبول",
+    "rejected": "مرفوض",
+    "author": "صاحب الاقتراح",
+    "status": "الحالة",
+    "reason": "السبب",
+    "votes": "الأصوات",
+    "accept": "قبول",
+    "reject": "رفض",
+    "suggestionClosed": "هذا الاقتراح تم حله من قبل.",
+    "suggestUsage": "اكتب اقتراحك: `!suggest <النص>`",
+    "suggestNoChannel": "ما في قناة اقتراحات. استخدم `!suggestconfig #قناة`.",
+    "suggestSent": "الاقتراح **#{id}** أُرسل إلى {channel}.",
+    "suggestConfigTitle": "الاقتراحات",
+    "suggestConfigUsage": "استخدم `!suggestconfig #قناة` لاختيار القناة.",
+    "suggestChannelSet": "قناة الاقتراحات: {channel}",
+    "channel": "القناة",
+    "channelMissing": "اذكر قناة أول.",
+    "roleMissing": "اذكر رتبة أول.",
+    "logChannel": "قناة السجل",
+    "supportRole": "رتبة الدعم",
+    "ticketTitle": "التذاكر",
+    "ticketPanelTitle": "تذاكر الدعم",
+    "ticketPanelText": "اختر تصنيفًا لفتح تذكرة خاصة.",
+    "ticketCategories": "التصنيفات",
+    "ticketNoCategories": "ما في تصنيفات بعد.",
+    "ticketPanelSent": "أُرسلت لوحة التذاكر إلى {channel}.",
+    "ticketCategoryUsage": "الاستخدام: `!ticket category add|remove <الاسم>`",
+    "ticketUsage": "`!ticket category add|remove <الاسم>` · `!ticket panel #قناة` · `!ticket log #قناة` · `!ticket role @رتبة`",
+    "ticketAlreadyOpen": "عندك تذكرة مفتوحة: {channel}",
+    "ticketOpenedTitle": "تم فتح التذكرة",
+    "ticketOwner": "صاحب التذكرة",
+    "ticketCategory": "التصنيف",
+    "ticketNumber": "رقم التذكرة",
+    "ticketOpenedText": "اشرح مشكلتك وسيرد عليك فريق الدعم. أغلق التذكرة بالزر تحت.",
+    "closeTicket": "إغلاق التذكرة",
+    "ticketCreated": "تم إنشاء تذكرتك: {channel}",
+    "ticketClosing": "تم إغلاق التذكرة. بتنحذف القناة بعد 5 ثواني.",
+    "starboardTitle": "لوحة النجوم",
+    "threshold": "الحد المطلوب",
+    "thresholdInvalid": "اكتب رقم بين 1 و 50.",
+    "excludedChannels": "القنوات المستثناة",
+    "excludedRoles": "الرتب المستثناة",
+    "starboardUsage": "`!starboard channel #قناة` · `!starboard threshold <رقم>` · `!starboard exclude #قناة @رتبة`",
+    "autoroleTitle": "الرتب",
+    "autoRoles": "الرتب التلقائية",
+    "autoroleUsage": "`!autorole add|remove @رتبة` · `!autorole self @رتبة` · `!autorole unself @رتبة` · `!autorole panel`",
+    "noSelfRoles": "ما في رتب اختيارية. أضف بـ `!autorole self @رتبة`.",
+    "selfRolesTitle": "رتب اختيارية",
+    "selfRolesText": "اضغط زر لإضافة أو إزالة رتبة.",
+    "selfRoleAdded": "تمت إضافة الرتبة: {role}",
+    "selfRoleRemoved": "تمت إزالة الرتبة: {role}",
+    "analyticsTitle": "إحصائيات السيرفر",
+    "members": "الأعضاء",
+    "totalMessages": "مجموع الرسائل",
+    "weekMessages": "رسائل آخر 7 أيام",
+    "joins": "الدخول",
+    "leaves": "الخروج",
+    "last7Days": "نشاط آخر 7 أيام",
+    "topMembers": "أكثر الأعضاء نشاطًا"
+  },
+  "missions": {
+    "title": "المهام",
+    "daily": "يومية",
+    "weekly": "أسبوعية",
+    "seasonal": "موسمية",
+    "period": "الفترة",
+    "progress": "التقدم",
+    "reward": "المكافأة",
+    "claimed": "تم استلام المكافأة",
+    "ready": "جاهزة للاستلام - استخدم `!claim`",
+    "claimable": "🎁 **{count}** مكافأة جاهزة. استخدم `!claim`.",
+    "none": "ما في مكافآت جاهزة بعد. كمّل اللعب!",
+    "nothingToClaim": "ما في شي جاهز للاستلام الآن. أكمل المهام أول.",
+    "claimTitle": "مكافآت المهام",
+    "unknown": "مهمة غير معروفة: `{id}`. شوف `!missions`.",
+    "list": {
+      "d_messages": "أرسل 15 رسالة",
+      "d_games": "العب 3 ألعاب",
+      "d_xp": "اكسب 50 خبرة",
+      "d_commands": "استخدم 5 أوامر",
+      "w_messages": "أرسل 100 رسالة",
+      "w_games": "العب 10 ألعاب",
+      "w_rep": "أعطِ نقطتي سمعة",
+      "w_friends": "كوّن صداقة جديدة واحدة",
+      "s_messages": "أرسل 500 رسالة هذا الموسم",
+      "s_games": "العب 30 لعبة هذا الموسم"
+    }
+  },
+  "season": {
+    "title": "تذكرة الموسم",
+    "level": "مستوى الموسم",
+    "xp": "خبرة الموسم",
+    "toNext": "باقي {xp} خبرة للمستوى التالي",
+    "maxLevel": "وصلت أعلى مستوى!",
+    "rewardsClaimed": "المكافآت المستلمة",
+    "rewards": "المكافآت",
+    "rank": "الترتيب",
+    "archive": "الأرشيف",
+    "back": "رجوع",
+    "passTitle": "مسار المكافآت",
+    "claimReward": "استلم المستوى {level}",
+    "claimed": "استلمت مكافأة المستوى {level}!",
+    "claim_locked": "المستوى {level} ما وصلته بعد.",
+    "claim_claimed": "مكافأة المستوى {level} استلمتها من قبل.",
+    "claim_unknown": "مستوى مكافأة غير معروف.",
+    "rankTitle": "ترتيب الموسم",
+    "noRank": "ما في أحد عنده خبرة موسم بعد.",
+    "yourPosition": "مركزك",
+    "archiveTitle": "المواسم السابقة",
+    "noArchive": "ما في مواسم منتهية بعد.",
+    "archiveNote": "المواسم السابقة تبقى محفوظة للأبد - مستواك وإنجازاتك الدائمة لا تُحذف أبدًا."
+  },
+  "theme": {
+    "title": "الثيمات",
+    "usage": "عاين ثيم بـ `!theme <المعرّف>` بعدين اضغط تطبيق.",
+    "notOwned": "ما تملك هذا الثيم. اشتريه من `!shop`.",
+    "previewTitle": "معاينة الثيم",
+    "name": "الثيم",
+    "rarity": "الندرة",
+    "previewText": "هكذا رح يبدو لون بطاقتك.",
+    "apply": "تطبيق",
+    "cancel": "إلغاء",
+    "appliedTitle": "تم تطبيق الثيم",
+    "applied": "ملفك الشخصي يستخدم الآن **{name}**."
+  },
+  "customize": {
+    "title": "التخصيص",
+    "preview": "معاينة مباشرة لستايل ملفك:",
+    "equipped": "المفعّل",
+    "none": "ما عندك عناصر تجميل بعد. اشترِ من `!shop`.",
+    "refresh": "تحديث",
+    "namePlaceholder": "اسمك",
+    "theme": "الثيمات",
+    "frame": "الإطارات",
+    "background": "الخلفيات"
+  },
+  "collection": {
+    "title": "المجموعة",
+    "empty": "مجموعتك فاضية. زر `!shop`.",
+    "footer": "فعّل العناصر بـ `!use <المعرّف>` · شوف السجل بـ `!transactions`.",
+    "kinds": {
+      "title": "الألقاب",
+      "theme": "الثيمات",
+      "frame": "الإطارات",
+      "background": "الخلفيات"
+    }
+  },
+  "badges": {
+    "title": "الشارات",
+    "equippedTitle": "اللقب المفعّل",
+    "unlocked": "الشارات المفتوحة"
+  },
+  "music": {
+    "panelTitle": "مشغل الموسيقى",
+    "nothingPlaying": "ما في شي شغال حاليًا.",
+    "previousTitle": "الأغنية السابقة",
+    "previousPlayed": "رجعت إلى الأغنية السابقة.",
+    "noPrevious": "لا توجد أغنية سابقة في هذه الجلسة.",
+    "requester": "طلبها",
+    "duration": "المدة",
+    "artist": "الفنان",
+    "source": "المصدر",
+    "volume": "الصوت",
+    "loop": "التكرار",
+    "upcoming": "{count} أغنية في القائمة",
+    "prev": "السابق",
+    "pause": "إيقاف",
+    "resume": "متابعة",
+    "skip": "تخطي",
+    "stop": "إنهاء",
+    "shuffle": "عشوائي",
+    "queue": "القائمة",
+    "queueTitle": "قائمة التشغيل",
+    "queueEmpty": "القائمة فاضية.",
+    "previous": "الصفحة السابقة",
+    "next": "الصفحة التالية",
+    "sessionEnded": "انتهت جلسة الموسيقى.",
+    "playUsage": "الاستخدام: `!play <رابط | ملف | بحث>`",
+    "ytdlpMissing": "البحث ويوتيوب يحتاج yt-dlp مثبت على الجهاز. الروابط الصوتية المباشرة والملفات المحلية تشتغل الآن.",
+    "invalidSource": "ما قدرت أقرأ هذا المصدر الصوتي.",
+    "duplicate": "هذه الأغنية شغالة أو موجودة بالقائمة من قبل.",
+    "addedTitle": "تمت الإضافة",
+    "added": "**{title}**\nالموقع: {position}",
+    "noVoice": "ادخل قناة صوتية أول.",
+    "noPermission": "ما عندي صلاحية أدخل قناتك الصوتية.",
+    "noSpeak": "ما عندي صلاحية أتكلم في قناتك الصوتية.",
+    "wrongChannel": "أوامر الموسيقى تشتغل فقط في {channel}.",
+    "djOnly": "فقط {role} يقدر يتحكم بالموسيقى.",
+    "noSession": "ما في شي شغال حاليًا.",
+    "sameChannel": "ادخل نفس القناة الصوتية اللي فيها البوت.",
+    "pauseTitle": "إيقاف مؤقت",
+    "paused": "تم إيقاف الموسيقى مؤقتًا.",
+    "resumed": "تمت متابعة الموسيقى.",
+    "nothingPaused": "ما في شي متوقف مؤقتًا.",
+    "resumeTitle": "متابعة",
+    "skipTitle": "تخطي",
+    "skipped": "انتقلت للأغنية التالية.",
+    "stopTitle": "إنهاء",
+    "stopped": "توقفت الموسيقى وتم مسح القائمة.",
+    "volumeTitle": "الصوت",
+    "volumeCurrent": "الصوت الحالي: **{volume}%**. اكتب رقم بين 1 و100 لتغييره.",
+    "volumeSet": "تم ضبط الصوت على **{volume}%**.",
+    "seekUsage": "الاستخدام: `!seek <ثواني | د:ث>`",
+    "seekTitle": "التقديم",
+    "seekDone": "انتقلت إلى **{time}**.",
+    "loopTitle": "التكرار",
+    "loopSet": "وضع التكرار: **{mode}**.",
+    "shuffleTitle": "العشوائي",
+    "shuffleOn": "تم خلط القائمة.",
+    "shuffleOff": "تم إيقاف الخلط.",
+    "removeUsage": "الاستخدام: `!remove <رقم الأغنية>`",
+    "removeInvalid": "رقم الأغنية غير موجود بالقائمة.",
+    "removeTitle": "تم الحذف",
+    "removeDone": "حذفت **{title}** من القائمة.",
+    "clearTitle": "تم مسح القائمة",
+    "clearDone": "حذفت **{count}** أغنية من القائمة.",
+    "leaveTitle": "خروج من الصوت",
+    "left": "خرجت من القناة الصوتية وأنهيت الجلسة.",
+    "joinTitle": "دخول للصوت",
+    "joined": "دخلت {channel}.",
+    "settingsTitle": "إعدادات الموسيقى",
+    "role": "رتبة",
+    "defaultVolume": "الصوت الافتراضي",
+    "channel": "قناة الموسيقى",
+    "panel": "لوحة التحكم",
+    "settingsUsage": "`!musicset dj @رتبة` · `!musicset volume <1-100>` · `!musicset channel #قناة` · `!musicset panel on|off`",
+    "notInChannel": "ادخل القناة الصوتية للمشغل لتتحكم فيه.",
+    "oldPanel": "هذه اللوحة من سيرفر آخر أو جلسة قديمة.",
+    "filterTitle": "فلتر الصوت",
+    "filter": "الفلتر"
+  }
+}

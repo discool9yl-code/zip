@@ -1,0 +1,1340 @@
+{
+  "brand": {
+    "name": "LOAYX",
+    "tagline": "Your Social Universe",
+    "footer": "LOAYX ✦ Your Social Universe"
+  },
+  "categories": {
+    "general": "General",
+    "profile": "My Profile",
+    "economy": "Economy",
+    "moderation": "Moderation",
+    "guild": "Server",
+    "utility": "Tools",
+    "settings": "Settings",
+    "social": "Social",
+    "administration": "Control",
+    "protection": "Protection",
+    "games": "Games",
+    "music": "Music"
+  },
+  "commands": {
+    "bank": {
+      "description": "LOAYX bank: account, stocks, property, business, challenges and wealth"
+    },
+    "ping": {
+      "name": "ping",
+      "description": "Check the bot connection speed"
+    },
+    "help": {
+      "name": "help",
+      "description": "See everything LOAYX can do"
+    },
+    "profile": {
+      "name": "profile",
+      "description": "View a LOAYX profile"
+    },
+    "language": {
+      "name": "language",
+      "description": "Choose the language LOAYX speaks to you"
+    },
+    "ban": {
+      "name": "ban",
+      "description": "Ban a member from the server"
+    },
+    "kick": {
+      "name": "kick",
+      "description": "Kick a member from the server"
+    },
+    "timeout": {
+      "name": "timeout",
+      "description": "Mute a member for a number of minutes"
+    },
+    "warn": {
+      "name": "warn",
+      "description": "Give a member a warning"
+    },
+    "warnings": {
+      "name": "warnings",
+      "description": "Show the warnings of a member"
+    },
+    "purge": {
+      "name": "purge",
+      "description": "Delete the last messages in this channel"
+    },
+    "slowmode": {
+      "name": "slowmode",
+      "description": "Set seconds between messages"
+    },
+    "autoreply": {
+      "name": "autoreply",
+      "description": "Manage automatic replies"
+    },
+    "welcome": {
+      "name": "welcome",
+      "description": "Set the welcome channel and message"
+    },
+    "antilink": {
+      "name": "antilink",
+      "description": "Block Discord invite links"
+    },
+    "balance": {
+      "name": "balance",
+      "description": "Show your coin balance"
+    },
+    "daily": {
+      "name": "daily",
+      "description": "Claim your daily coins"
+    },
+    "coinflip": {
+      "name": "coinflip",
+      "description": "Bet coins on heads or tails"
+    },
+    "dice": {
+      "name": "dice",
+      "description": "Roll a dice (1-6)"
+    },
+    "avatar": {
+      "name": "avatar",
+      "description": "Show a user avatar in full size"
+    },
+    "serverinfo": {
+      "name": "serverinfo",
+      "description": "Show information about this server"
+    },
+    "rank": {
+      "name": "rank",
+      "description": "Show your level and XP"
+    },
+    "slots": {
+      "name": "slots",
+      "description": "Bet coins on the slot machine"
+    },
+    "bio": {
+      "name": "bio",
+      "description": "Set or clear your profile bio"
+    },
+    "title": {
+      "name": "title",
+      "description": "Set or clear your profile title"
+    },
+    "stats": {
+      "name": "stats",
+      "description": "Show activity statistics of a user"
+    },
+    "leaderboard": {
+      "name": "leaderboard",
+      "description": "Show the XP leaderboard"
+    },
+    "achievements": {
+      "name": "achievements",
+      "description": "Show achievements of a user"
+    },
+    "reputation": {
+      "name": "reputation",
+      "description": "Show reputation of a user"
+    },
+    "deposit": {
+      "name": "deposit",
+      "description": "Move coins from your wallet to the bank"
+    },
+    "withdraw": {
+      "name": "withdraw",
+      "description": "Move coins from the bank to your wallet"
+    },
+    "pay": {
+      "name": "pay",
+      "description": "Send coins to another user"
+    },
+    "weekly": {
+      "name": "weekly",
+      "description": "Claim your weekly coins"
+    },
+    "transactions": {
+      "name": "transactions",
+      "description": "Show your latest coin transactions"
+    },
+    "richest": {
+      "name": "richest",
+      "description": "Show the richest users"
+    },
+    "rep": {
+      "name": "rep",
+      "description": "Give a reputation point to a user"
+    },
+    "friends": {
+      "name": "friends",
+      "description": "Show your friends list"
+    },
+    "friend": {
+      "name": "friend",
+      "description": "Manage friend requests"
+    },
+    "setprefix": {
+      "name": "setprefix",
+      "description": "Change the command prefix of this server"
+    },
+    "setlanguage": {
+      "name": "setlanguage",
+      "description": "Set the default language of this server"
+    },
+    "settings": {
+      "name": "settings",
+      "description": "Show the LOAYX settings of this server"
+    },
+    "unban": {
+      "name": "unban",
+      "description": "Unban a user by ID"
+    },
+    "softban": {
+      "name": "softban",
+      "description": "Ban then unban a member"
+    },
+    "unmute": {
+      "name": "unmute",
+      "description": "Remove a timeout from a member"
+    },
+    "clearwarns": {
+      "name": "clearwarns",
+      "description": "Clear all warnings of a member"
+    },
+    "nick": {
+      "name": "nick",
+      "description": "Change or reset a member nickname"
+    },
+    "role": {
+      "name": "role",
+      "description": "Add, remove or list member roles"
+    },
+    "cases": {
+      "name": "cases",
+      "description": "Moderation history of a user"
+    },
+    "move": {
+      "name": "move",
+      "description": "Move a member to another voice channel"
+    },
+    "disconnect": {
+      "name": "disconnect",
+      "description": "Disconnect a member from voice"
+    },
+    "deafen": {
+      "name": "deafen",
+      "description": "Server-deafen a member"
+    },
+    "undeafen": {
+      "name": "undeafen",
+      "description": "Remove server-deafen from a member"
+    },
+    "lock": {
+      "name": "lock",
+      "description": "Lock this channel"
+    },
+    "unlock": {
+      "name": "unlock",
+      "description": "Unlock this channel"
+    },
+    "cmdconfig": {
+      "name": "cmdconfig",
+      "description": "Enable, disable or restrict a command"
+    },
+    "protection": {
+      "name": "protection",
+      "description": "Server protection dashboard"
+    },
+    "logs": {
+      "name": "logs",
+      "description": "Configure server logs"
+    },
+    "speed": {
+      "name": "speed",
+      "description": "Type the sentence before the timer ends"
+    },
+    "flags": {
+      "name": "flags",
+      "description": "Guess the country from its flag"
+    },
+    "capitals": {
+      "name": "capitals",
+      "description": "Name the capital of a country"
+    },
+    "trivia": {
+      "name": "trivia",
+      "description": "Answer general knowledge questions"
+    },
+    "riddle": {
+      "name": "riddle",
+      "description": "Solve riddles"
+    },
+    "emoji": {
+      "name": "emoji",
+      "description": "Guess the title from emojis"
+    },
+    "scramble": {
+      "name": "scramble",
+      "description": "Reconstruct the scrambled word"
+    },
+    "reverse": {
+      "name": "reverse",
+      "description": "Un-reverse the word"
+    },
+    "math": {
+      "name": "math",
+      "description": "Solve a math question"
+    },
+    "xo": {
+      "name": "xo",
+      "description": "Challenge a member to XO"
+    },
+    "games": {
+      "name": "games",
+      "description": "Your game statistics and leaderboards"
+    },
+    "shop": {
+      "name": "shop",
+      "description": "Browse the title shop"
+    },
+    "buy": {
+      "name": "buy",
+      "description": "Buy an item from the shop"
+    },
+    "sell": {
+      "name": "sell",
+      "description": "Sell an inventory item"
+    },
+    "inventory": {
+      "name": "inventory",
+      "description": "Show your inventory"
+    },
+    "use": {
+      "name": "use",
+      "description": "Equip an item title"
+    },
+    "gift": {
+      "name": "gift",
+      "description": "Gift an item to another user"
+    },
+    "trade": {
+      "name": "trade",
+      "description": "Trade items with other members"
+    },
+    "giveaway": {
+      "name": "giveaway",
+      "description": "Create a giveaway"
+    },
+    "poll": {
+      "name": "poll",
+      "description": "Create a poll"
+    },
+    "ticket": {
+      "name": "ticket",
+      "description": "Configure the ticket system"
+    },
+    "suggestconfig": {
+      "name": "suggestconfig",
+      "description": "Set the suggestions channel"
+    },
+    "suggest": {
+      "name": "suggest",
+      "description": "Send a suggestion"
+    },
+    "starboard": {
+      "name": "starboard",
+      "description": "Configure the starboard"
+    },
+    "autorole": {
+      "name": "autorole",
+      "description": "Manage auto roles and self roles"
+    },
+    "analytics": {
+      "name": "analytics",
+      "description": "Server activity analytics"
+    },
+    "missions": {
+      "name": "missions",
+      "description": "Show your daily, weekly and seasonal missions"
+    },
+    "mission": {
+      "name": "mission",
+      "description": "Show one mission in detail"
+    },
+    "claim": {
+      "name": "claim",
+      "description": "Claim rewards of all completed missions"
+    },
+    "season": {
+      "name": "season",
+      "description": "Show the current season and your Season Pass"
+    },
+    "seasonrank": {
+      "name": "seasonrank",
+      "description": "Show the current season leaderboard"
+    },
+    "collection": {
+      "name": "collection",
+      "description": "Show everything you own"
+    },
+    "customize": {
+      "name": "customize",
+      "description": "Preview and manage your profile customization"
+    },
+    "theme": {
+      "name": "theme",
+      "description": "Preview and apply a profile theme"
+    },
+    "badges": {
+      "name": "badges",
+      "description": "Show your badges and equipped title"
+    },
+    "play": {
+      "name": "play",
+      "description": "Play a song URL, file or search text"
+    },
+    "pause": {
+      "name": "pause",
+      "description": "Pause the current song"
+    },
+    "resume": {
+      "name": "resume",
+      "description": "Resume the paused song"
+    },
+    "previous": {
+      "name": "previous",
+      "description": "Play the previous song"
+    },
+    "skip": {
+      "name": "skip",
+      "description": "Skip the current song"
+    },
+    "stop": {
+      "name": "stop",
+      "description": "Stop playback and clear the queue"
+    },
+    "queue": {
+      "name": "queue",
+      "description": "Show the music queue"
+    },
+    "nowplaying": {
+      "name": "nowplaying",
+      "description": "Show the current song panel"
+    },
+    "volume": {
+      "name": "volume",
+      "description": "Set the music volume (1-100)"
+    },
+    "seek": {
+      "name": "seek",
+      "description": "Jump to a position in the song"
+    },
+    "loop": {
+      "name": "loop",
+      "description": "Cycle loop mode: off / track / queue"
+    },
+    "shuffle": {
+      "name": "shuffle",
+      "description": "Shuffle the queue"
+    },
+    "remove": {
+      "name": "remove",
+      "description": "Remove a song from the queue"
+    },
+    "clear": {
+      "name": "clear",
+      "description": "Clear the music queue"
+    },
+    "leave": {
+      "name": "leave",
+      "description": "Leave the voice channel"
+    },
+    "join": {
+      "name": "join",
+      "description": "Join your voice channel"
+    },
+    "musicset": {
+      "name": "musicset",
+      "description": "Music settings for this server"
+    },
+    "stocks": {
+      "name": "stocks",
+      "description": "Stock market"
+    },
+    "invest": {
+      "name": "invest",
+      "description": "Invest in stocks"
+    },
+    "portfolio": {
+      "name": "portfolio",
+      "description": "Stock portfolio"
+    },
+    "buystock": {
+      "name": "buystock",
+      "description": "Buy a stock"
+    },
+    "sellstock": {
+      "name": "sellstock",
+      "description": "Sell a stock"
+    },
+    "blackjack": {
+      "name": "blackjack",
+      "description": "Blackjack with Hit, Stand and Double buttons"
+    },
+    "roulette": {
+      "name": "roulette",
+      "description": "Roulette: bet on red, black, zero or a number"
+    },
+    "vault": {
+      "name": "vault",
+      "description": "Your protected vault: balance, deposit and withdraw"
+    },
+    "steal": {
+      "name": "steal",
+      "description": "Try to steal from another member (30m cooldown)"
+    },
+    "hug": {
+      "name": "hug",
+      "description": "Hug"
+    },
+    "kiss": {
+      "name": "kiss",
+      "description": "Kiss"
+    },
+    "pat": {
+      "name": "pat",
+      "description": "Pat"
+    },
+    "wave": {
+      "name": "wave",
+      "description": "Wave"
+    },
+    "punch": {
+      "name": "punch",
+      "description": "Punch"
+    },
+    "poke": {
+      "name": "poke",
+      "description": "Poke"
+    },
+    "slap": {
+      "name": "slap",
+      "description": "Slap"
+    },
+    "cuddle": {
+      "name": "cuddle",
+      "description": "Cuddle"
+    },
+    "highfive": {
+      "name": "highfive",
+      "description": "High five"
+    },
+    "boop": {
+      "name": "boop",
+      "description": "Boop"
+    },
+    "handhold": {
+      "name": "handhold",
+      "description": "Hold hands"
+    },
+    "dance": {
+      "name": "dance",
+      "description": "Dance"
+    },
+    "bite": {
+      "name": "bite",
+      "description": "Bite"
+    },
+    "cry": {
+      "name": "cry",
+      "description": "Cry"
+    },
+    "blush": {
+      "name": "blush",
+      "description": "Blush"
+    },
+    "laugh": {
+      "name": "laugh",
+      "description": "Laugh"
+    },
+    "replay": {
+      "name": "replay",
+      "description": "Show or answer the last reaction you received"
+    },
+    "lick": {
+      "name": "lick",
+      "description": "Lick"
+    },
+    "bonk": {
+      "name": "bonk",
+      "description": "Bonk"
+    },
+    "yeet": {
+      "name": "yeet",
+      "description": "Yeet"
+    },
+    "squish": {
+      "name": "squish",
+      "description": "Squish"
+    },
+    "stare": {
+      "name": "stare",
+      "description": "Stare"
+    },
+    "facepalm": {
+      "name": "facepalm",
+      "description": "Facepalm"
+    },
+    "shrug": {
+      "name": "shrug",
+      "description": "Shrug"
+    },
+    "faint": {
+      "name": "faint",
+      "description": "Faint"
+    },
+    "rage": {
+      "name": "rage",
+      "description": "Rage"
+    },
+    "gasp": {
+      "name": "gasp",
+      "description": "Gasp"
+    },
+    "heartbreak": {
+      "name": "heartbreak",
+      "description": "Heartbreak"
+    },
+    "flirt": {
+      "name": "flirt",
+      "description": "Flirt"
+    },
+    "tease": {
+      "name": "tease",
+      "description": "Tease"
+    },
+    "wink": {
+      "name": "wink",
+      "description": "Wink"
+    },
+    "cheer": {
+      "name": "cheer",
+      "description": "Cheer"
+    },
+    "tickle": {
+      "name": "tickle",
+      "description": "Tickle"
+    },
+    "filter": {
+      "name": "filter",
+      "description": "Change the music sound filter (bass, nightcore, 8D...)"
+    },
+    "xp": {
+      "name": "xp",
+      "description": "Show or toggle XP and levels for this server (admin)"
+    },
+    "stream": {
+      "name": "stream",
+      "description": "Can LOAYX open a camera or share screen? (Discord limits)"
+    },
+    "guess": {
+      "name": "guess",
+      "description": "Guess the secret number (1-100) with higher/lower hints"
+    },
+    "wyr": {
+      "name": "wyr",
+      "description": "Would you rather? A voting question for the whole channel"
+    },
+    "chess": {
+      "name": "chess",
+      "description": "Play chess vs a friend or the bot (pick piece + destination)"
+    },
+    "tempvoice": {
+      "name": "tempvoice",
+      "description": "Set up temporary voice rooms with an owner control panel"
+    },
+    "staff": {
+      "name": "staff",
+      "description": "Staff team: applications, points, promotions, leave"
+    },
+    "bomb": {
+      "name": "bomb",
+      "description": "Pass the bomb before it explodes — holder loses points"
+    },
+    "wisdom": {
+      "name": "wisdom",
+      "description": "A random wisdom quote"
+    },
+    "tweet": {
+      "name": "tweet",
+      "description": "A random funny tweet-style line"
+    },
+    "dashboard": {
+      "name": "dashboard",
+      "description": "Link to the bot stats dashboard (admin)"
+    },
+    "mafia": {
+      "name": "mafia",
+      "description": "Mafia party game: secret roles, night actions, day voting (4+ players)"
+    },
+    "chairs": {
+      "name": "chairs",
+      "description": "Musical chairs: sit before others or get eliminated (3+ players)"
+    },
+    "outsider": {
+      "name": "outsider",
+      "description": "The outsider has a different word — discuss, then vote (3+ players)"
+    },
+    "hide": {
+      "name": "hide",
+      "description": "Hide & seek: one hidden door of ten, first finder wins"
+    },
+    "replica": {
+      "name": "replica",
+      "description": "Repeat the growing sequence exactly"
+    },
+    "button": {
+      "name": "button",
+      "description": "Reaction game: press the button the moment it appears"
+    },
+    "rps": {
+      "name": "rps",
+      "description": "Rock paper scissors vs the bot"
+    },
+    "joke": {
+      "name": "joke",
+      "description": "A random joke"
+    },
+    "ai": {
+      "name": "ai",
+      "description": "Ask LOAYX a question (uses your Anthropic key when configured)"
+    },
+    "mahbas": {
+      "name": "mahbas",
+      "description": "Team word-hide game: guess the hidden word in the sentence (5 rounds)"
+    },
+    "voicetest": {
+      "name": "voicetest",
+      "description": "Voice test: bot joins your channel and loops a song to check sound"
+    }
+  },
+  "ping": {
+    "title": "Connection Status",
+    "roundtrip": "Roundtrip",
+    "websocket": "Websocket",
+    "pauses": "Process pauses",
+    "online": "All systems online"
+  },
+  "help": {
+    "title": "Command Center",
+    "subtitle": "Everything you can do right now",
+    "prefix": "Commands start with {prefix}",
+    "footer": "More adventures are on the way.",
+    "emptyCategory": "No commands in this category."
+  },
+  "profile": {
+    "title": "Profile",
+    "memberSince": "Member since",
+    "language": "Language",
+    "userId": "User ID",
+    "level": "Level",
+    "refresh": "Refresh",
+    "refreshed": "Profile updated",
+    "notFound": "That user could not be found.",
+    "xp": "XP",
+    "bioTitle": "Biography",
+    "bioUsage": "Usage: `!bio <text>` or `!bio clear`",
+    "bioTooLong": "The bio must be 200 characters or less.",
+    "bioSaved": "Bio saved:\n> {bio}",
+    "bioCleared": "Bio cleared.",
+    "titleTitle": "Title",
+    "titleUsage": "Usage: `!title <text>` or `!title clear`",
+    "titleTooLong": "The title must be 40 characters or less.",
+    "titleSaved": "Title saved: **{title}**",
+    "titleCleared": "Title cleared.",
+    "statsTitle": "Statistics",
+    "messages": "Messages",
+    "reputation": "Reputation",
+    "friends": "Friends",
+    "achievements": "Achievements",
+    "leaderboardTitle": "XP Leaderboard",
+    "leaderboardEmpty": "No one has XP yet.",
+    "seasonLevel": "Season"
+  },
+  "language": {
+    "title": "Language",
+    "current": "Current language",
+    "changed": "Language updated to English",
+    "usage": "Switch with {prefix}language en or {prefix}language ar",
+    "optionEnglish": "English",
+    "optionArabic": "العربية"
+  },
+  "errors": {
+    "title": "Something went wrong",
+    "generic": "Something went wrong. Please try again.",
+    "notAllowed": "You can't use this button.",
+    "missingPermissions": "You don't have permission to use this command.",
+    "guildOnly": "This command only works inside a server.",
+    "unknownCommand": "Unknown command. Use `{prefix}help` to see all commands.",
+    "cooldown": "Slow down. Try again in {seconds}s.",
+    "didYouMean": "Unknown command. Did you mean `{command}`? Use `{prefix}help`.",
+    "commandChannel": "This command is not allowed in this channel.",
+    "commandRole": "You don't have a role allowed to use this command."
+  },
+  "mod": {
+    "targetNotFound": "Member not found. Mention them or give their ID.",
+    "notBannable": "I can't ban this member - check role hierarchy.",
+    "notKickable": "I can't kick this member - check role hierarchy.",
+    "banTitle": "Member banned",
+    "banDone": "**{user}** was banned.\n**Reason** · {reason}",
+    "kickTitle": "Member kicked",
+    "kickDone": "**{user}** was kicked.\n**Reason** · {reason}",
+    "timeoutTitle": "Member muted",
+    "timeoutDone": "**{user}** was muted for {minutes} minute(s).\n**Reason** · {reason}",
+    "timeoutInvalid": "Give a number of minutes between 1 and 40320.",
+    "warnTitle": "Warning added",
+    "warnDone": "**{user}** now has {count} warning(s).\n**Reason** · {reason}",
+    "warningsTitle": "Warnings",
+    "warningsEmpty": "**{user}** has no warnings.",
+    "warningsList": "**{user}** has {count} warning(s):",
+    "purgeTitle": "Messages deleted",
+    "purgeDone": "Deleted **{count}** message(s).",
+    "purgeInvalid": "Give a number between 1 and 100.",
+    "slowmodeTitle": "Slowmode updated",
+    "slowmodeDone": "Slowmode is now **{seconds}** second(s).",
+    "slowmodeInvalid": "Give a number between 0 and 21600.",
+    "userIdInvalid": "Give a valid user ID.",
+    "notBanned": "This user is not banned.",
+    "unbanTitle": "Member unbanned",
+    "unbanDone": "**{user}** was unbanned.\n**Case** · #{case}",
+    "softbanTitle": "Member softbanned",
+    "softbanDone": "**{user}** was softbanned.\n**Case** · #{case}",
+    "unmuteTitle": "Member unmuted",
+    "unmuteDone": "**{user}** was unmuted.\n**Case** · #{case}",
+    "noWarnings": "This user has no warnings.",
+    "clearwarnsTitle": "Warnings cleared",
+    "clearwarnsDone": "Cleared **{count}** warning(s) of **{user}**.",
+    "notManageable": "I can't manage this member (role hierarchy).",
+    "nickTitle": "Nickname",
+    "nickDone": "**{user}** is now **{nick}**.",
+    "nickReset": "**{user}**'s nickname was reset.",
+    "rolesTitle": "Roles of {user}",
+    "roleUsage": "Usage: `!role add|remove @member @role` or `!role list @member`",
+    "roleMissing": "Mention the role too.",
+    "roleHierarchy": "That role is above my highest role.",
+    "roleTitle": "Roles updated",
+    "roleAdded": "Added **{role}** to **{user}**.",
+    "roleRemoved": "Removed **{role}** from **{user}**.",
+    "noCases": "No moderation cases.",
+    "casesTitle": "Moderation history · {user}",
+    "purgeUserMissing": "Mention the user to purge.",
+    "purgeNothing": "No messages matched.",
+    "lockTitle": "Channel locked",
+    "lockDone": "{channel} is now locked.",
+    "unlockTitle": "Channel unlocked",
+    "unlockDone": "{channel} is now unlocked.",
+    "voiceMissing": "This member is not in a voice channel.",
+    "channelMissing": "Mention a voice channel.",
+    "moveTitle": "Member moved",
+    "moveDone": "Moved **{user}** to {channel}.",
+    "disconnectTitle": "Member disconnected",
+    "disconnectDone": "Disconnected **{user}** from voice.",
+    "deafenTitle": "Member deafened",
+    "deafenDone": "Server-deafened **{user}**.",
+    "undeafenTitle": "Member undeafened",
+    "undeafenDone": "Removed server-deafen from **{user}**."
+  },
+  "autoreply": {
+    "title": "Auto replies",
+    "usage": "Usage: `!autoreply add <trigger> | <response>`, `!autoreply remove <trigger>`, `!autoreply list`",
+    "usageAdd": "Usage: `!autoreply add <trigger> | <response>`",
+    "usageRemove": "Usage: `!autoreply remove <trigger>`",
+    "added": "Auto reply saved for **{trigger}**.",
+    "removed": "Auto reply removed for **{trigger}**.",
+    "notFound": "No auto reply with that trigger.",
+    "empty": "No auto replies yet."
+  },
+  "welcome": {
+    "title": "Welcome",
+    "usage": "Usage: `!welcome #channel [message]` or `!welcome off`.\nPlaceholders: `{user}`, `{server}`, `{count}`.",
+    "disabled": "Welcome messages disabled.",
+    "saved": "Welcome channel: {channel}\nMessage: {message}",
+    "default": "Welcome {user} to {server}! You are member #{count}.",
+    "defaultText": "Welcome {user} to {server}! You are member #{count}.",
+    "cardTitle": "Welcome"
+  },
+  "antilink": {
+    "title": "Antilink",
+    "usage": "Antilink is currently **{state}**. Use `!antilink on` or `!antilink off`.",
+    "enabled": "Invite links will now be deleted.",
+    "disabled": "Invite link protection disabled.",
+    "deleted": "{user}, invite links are not allowed here."
+  },
+  "economy": {
+    "balanceTitle": "Wallet",
+    "balance": "You have **{coins}** coins.",
+    "dailyTitle": "Daily reward",
+    "dailyClaimed": "You received **{amount}** coins! Balance: **{coins}**.",
+    "dailyAlready": "You already claimed today. Come back tomorrow!",
+    "coinflipUsage": "Usage: `!coinflip heads|tails <bet>`",
+    "notEnoughCoins": "You don't have enough coins.",
+    "coinflipTitle": "Coinflip",
+    "heads": "Heads",
+    "tails": "Tails",
+    "coinflipWon": "It landed on **{result}** - you won **{bet}** coins! Balance: **{coins}**.",
+    "coinflipLost": "It landed on **{result}** - you lost **{bet}** coins. Balance: **{coins}**.",
+    "diceTitle": "Dice",
+    "diceResult": "You rolled **{value}**.",
+    "slotsUsage": "Usage: `!slots <bet>`",
+    "slotsTitle": "Slot machine",
+    "slotsWon": "You won **{payout}** coins (x{multiplier})! Balance: **{coins}**.",
+    "slotsLost": "You lost your bet. Balance: **{coins}**.",
+    "wallet": "Wallet",
+    "bank": "Bank",
+    "total": "Total",
+    "amountInvalid": "Give a valid amount (number or `all`).",
+    "notEnoughBank": "You don't have enough coins in the bank.",
+    "depositTitle": "Deposit",
+    "depositDone": "Deposited **{amount}** coins.\nWallet: **{coins}** · Bank: **{bank}**",
+    "withdrawTitle": "Withdraw",
+    "withdrawDone": "Withdrew **{amount}** coins.\nWallet: **{coins}** · Bank: **{bank}**",
+    "payTitle": "Transfer",
+    "payDone": "Sent **{amount}** coins to **{user}**.\nYour wallet: **{coins}**",
+    "paySelf": "You can't pay yourself.",
+    "targetMissing": "Mention a user first.",
+    "weeklyTitle": "Weekly reward",
+    "weeklyClaimed": "You received **{amount}** coins! Balance: **{coins}**.",
+    "weeklyAlready": "You already claimed this week. Come back next week!",
+    "transactionsTitle": "Transactions",
+    "noTransactions": "No transactions yet.",
+    "richestTitle": "Richest users",
+    "coins": "coins"
+  },
+  "utility": {
+    "avatarTitle": "{user}'s avatar",
+    "serverTitle": "Server information",
+    "members": "Members",
+    "owner": "Owner",
+    "channels": "Channels",
+    "roles": "Roles",
+    "created": "Created"
+  },
+  "levels": {
+    "rankTitle": "Rank",
+    "level": "Level",
+    "xp": "XP",
+    "toNext": "XP to next level",
+    "levelUpTitle": "Level up!",
+    "levelUp": "{user} reached **level {level}**!"
+  },
+  "reputation": {
+    "title": "Reputation",
+    "info": "**{user}** has **{reputation}** reputation points and gave **{given}**.",
+    "givenTitle": "Reputation given",
+    "given": "You gave a reputation point to **{user}**. They now have **{reputation}**.",
+    "self": "You can't give reputation to yourself.",
+    "cooldown": "You already gave reputation today. Try again in {hours} hour(s)."
+  },
+  "friends": {
+    "title": "Friends",
+    "empty": "You have no friends yet. Use `!friend add @user`.",
+    "usage": "Usage: `!friend add|accept|decline|remove @user` or `!friend requests`",
+    "requests": "Incoming requests: {list}",
+    "self": "You can't add yourself.",
+    "already": "You are already friends.",
+    "pending": "This user already sent you a request - use `!friend accept @user`.",
+    "requestSent": "Friend request sent to **{user}**.",
+    "noRequest": "No pending request from this user.",
+    "accepted": "You are now friends with **{user}**.",
+    "declined": "Request from **{user}** declined.",
+    "notFriends": "You are not friends with this user.",
+    "removed": "Removed **{user}** from your friends."
+  },
+  "achievements": {
+    "title": "Achievements · {user} ({unlocked}/{total})",
+    "unlockedTitle": "Achievement unlocked",
+    "unlocked": "{user} unlocked new achievements:",
+    "list": {
+      "first_steps": "First Steps",
+      "chatterbox": "Chatterbox",
+      "level_5": "Rising Star",
+      "level_10": "Veteran",
+      "wealthy": "Wealthy",
+      "first_friend": "First Friend",
+      "respected": "Respected",
+      "generous": "Generous"
+    }
+  },
+  "administration": {
+    "prefixInvalid": "Give a prefix without spaces (max 5 characters).",
+    "prefixTitle": "Prefix",
+    "prefixDone": "The command prefix is now `{prefix}`.",
+    "languageInvalid": "Choose one of: {languages}",
+    "languageTitle": "Server language",
+    "languageDone": "The default server language is now `{language}`.",
+    "settingsTitle": "Server settings",
+    "prefixLabel": "Prefix",
+    "languageLabel": "Language",
+    "welcomeLabel": "Welcome channel",
+    "antilinkLabel": "Antilink",
+    "commandNotFound": "Command not found.",
+    "cmdConfigTitle": "Command settings · {command}",
+    "enabledLabel": "Enabled",
+    "channelsLabel": "Channels",
+    "rolesLabel": "Roles",
+    "cmdConfigUsage": "Usage: `!cmdconfig <command> enable|disable|channel add|remove #channel|role add|remove @role|reset`",
+    "targetMissing": "Mention the target first (channel or role)."
+  },
+  "protection": {
+    "title": "Protection",
+    "toggleUsage": "Usage: `!protection <module> on|off`",
+    "toggled": "**{module}** is now **{state}**.",
+    "thresholdInvalid": "Give a number between 2 and 50.",
+    "thresholdSet": "Raid threshold set to **{threshold}** joins/minute.",
+    "verifyUsage": "Usage: `!protection verify #channel @role`",
+    "verifyPanelTitle": "Verification",
+    "verifyPanelText": "Click the button below to verify and get access to the server.",
+    "verifyButton": "Verify",
+    "verifySetup": "Verification panel sent to {channel} with role **{role}**.",
+    "noEvents": "No security events yet.",
+    "threshold": "threshold {threshold}/min",
+    "recentEvents": "Recent security events",
+    "usage": "`!protection antispam|antiraid|antibot on/off` · `!protection threshold <n>` · `!protection verify #channel @role`",
+    "verifyDisabled": "Verification is not configured.",
+    "alreadyVerified": "You are already verified.",
+    "verifiedTitle": "Verified",
+    "verified": "You now have access. Welcome!",
+    "verifyFailed": "I couldn't give you the role. Check my permissions."
+  },
+  "logs": {
+    "title": "Logs",
+    "channelSet": "Log channel set to {channel}.",
+    "eventInvalid": "Unknown event. Available: {events}",
+    "enabled": "Logging enabled for **{event}**.",
+    "disabled": "Logging disabled for **{event}**.",
+    "testTitle": "Log test",
+    "testBody": "If you can read this, logging works.",
+    "testSent": "Test log sent.",
+    "channelLabel": "Channel",
+    "eventsLabel": "Events",
+    "usage": "`!logs channel #channel` · `!logs enable|disable <event>` · `!logs test`"
+  },
+  "games": {
+    "channelBusy": "A game is already running in this channel. Wait for it to finish.",
+    "timeLimit": "Time limit: {seconds}s",
+    "hint": "Hint",
+    "correctTitle": "Correct answer!",
+    "correct": "{user} answered **{answer}** · +{points} points · +{reward} coins",
+    "timeoutTitle": "Time's up",
+    "timeout": "No one answered. The correct answer was **{answer}**.",
+    "speedTitle": "Speed typing",
+    "flagsTitle": "Flags",
+    "flagsPrompt": "Which country does this flag belong to?",
+    "capitalsTitle": "Capitals",
+    "capitalsPrompt": "What is the capital?",
+    "triviaTitle": "Trivia",
+    "riddlesTitle": "Riddles",
+    "emojiTitle": "Emoji quiz",
+    "scrambleTitle": "Scrambled word",
+    "reverseTitle": "Reversed word",
+    "mathTitle": "Math",
+    "xoTitle": "XO Challenge",
+    "xoInvite": "{challenger} challenged {opponent} to XO!",
+    "accept": "Accept",
+    "decline": "Decline",
+    "draw": "It's a draw!",
+    "winner": "{user} won!",
+    "turn": "{user}'s turn",
+    "rematch": "Rematch",
+    "statsTitle": "Games",
+    "noStats": "No games played yet.",
+    "totalPoints": "Total points",
+    "totalWins": "Total wins",
+    "mine": "My stats",
+    "weekly": "Weekly top",
+    "global": "All-time top",
+    "points": "points",
+    "expired": "This game has expired.",
+    "wrongAnswer": "Wrong answer, try again.",
+    "notYourTurn": "It's not your turn.",
+    "cellTaken": "That cell is already taken.",
+    "challengeSelf": "You can't challenge yourself.",
+    "challengeBot": "You can't challenge a bot.",
+    "declined": "Challenge declined."
+  },
+  "shop": {
+    "title": "Title Shop",
+    "footer": "Use `!buy <id>` to purchase · `!use <id>` to equip · `!inventory` to view your items",
+    "buyTitle": "Purchase complete",
+    "buyDone": "Bought **{item}** for **{price}** coins. Balance: **{coins}**.",
+    "sellTitle": "Item sold",
+    "sellDone": "Sold **{item}** for **{amount}** coins.",
+    "inventoryTitle": "Inventory",
+    "inventoryEmpty": "Your inventory is empty. Visit `!shop`.",
+    "useTitle": "Title equipped",
+    "useDone": "Your profile title is now **{title}**.",
+    "giftTitle": "Gift sent",
+    "giftDone": "Gifted **{item}** to **{user}**.",
+    "giftSelf": "You can't gift yourself.",
+    "tradeTitle": "Trade",
+    "tradeListTitle": "Incoming trades",
+    "tradeEmpty": "No pending trade offers.",
+    "tradeSent": "Trade offer **#{id}** sent to **{user}** for **{item}**.",
+    "tradeAccepted": "Trade accepted: you received **{item}**.",
+    "tradeDeclined": "Trade declined.",
+    "tradeMissing": "Offer not found or already resolved.",
+    "tradeUsage": "Usage: `!trade @user <item>` · `!trade list` · `!trade accept <id>` · `!trade decline <id>`",
+    "itemMissing": "Item not found. Check `!shop`.",
+    "notOwned": "You don't own this item."
+  },
+  "server": {
+    "giveawayTitle": "Giveaway",
+    "giveawayEnded": "Giveaway ended",
+    "prize": "Prize",
+    "host": "Host",
+    "winners": "Winners",
+    "entries": "Entries",
+    "wonBy": "Won by",
+    "noWinners": "No participants",
+    "ends": "Ends",
+    "join": "Join",
+    "leave": "Leave",
+    "giveawayUsage": "Usage: `!giveaway <prize> | <duration 30m/1h/1d> | <winners>`",
+    "giveawayJoined": "You joined the giveaway!",
+    "giveawayLeft": "You left the giveaway.",
+    "pollUsage": "Usage: `!poll <question> | <option1> | <option2> [| 1h]`",
+    "pollEnded": "Poll ended",
+    "totalVotes": "Total votes",
+    "endPoll": "End poll",
+    "refresh": "Refresh",
+    "suggestionTitle": "Suggestion",
+    "pending": "Pending",
+    "accepted": "Accepted",
+    "rejected": "Rejected",
+    "author": "Author",
+    "status": "Status",
+    "reason": "Reason",
+    "votes": "Votes",
+    "accept": "Accept",
+    "reject": "Reject",
+    "suggestionClosed": "This suggestion is already resolved.",
+    "suggestUsage": "Write your suggestion: `!suggest <text>`",
+    "suggestNoChannel": "No suggestions channel configured. Use `!suggestconfig #channel`.",
+    "suggestSent": "Suggestion **#{id}** sent to {channel}.",
+    "suggestConfigTitle": "Suggestions",
+    "suggestConfigUsage": "Use `!suggestconfig #channel` to choose the channel.",
+    "suggestChannelSet": "Suggestions channel: {channel}",
+    "channel": "Channel",
+    "channelMissing": "Mention a channel first.",
+    "roleMissing": "Mention a role first.",
+    "logChannel": "Log channel",
+    "supportRole": "Support role",
+    "ticketTitle": "Tickets",
+    "ticketPanelTitle": "Support Tickets",
+    "ticketPanelText": "Choose a category below to open a private ticket.",
+    "ticketCategories": "Categories",
+    "ticketNoCategories": "No categories yet.",
+    "ticketPanelSent": "Ticket panel sent to {channel}.",
+    "ticketCategoryUsage": "Usage: `!ticket category add|remove <name>`",
+    "ticketUsage": "`!ticket category add|remove <name>` · `!ticket panel #channel` · `!ticket log #channel` · `!ticket role @role`",
+    "ticketAlreadyOpen": "You already have an open ticket: {channel}",
+    "ticketOpenedTitle": "Ticket opened",
+    "ticketOwner": "Owner",
+    "ticketCategory": "Category",
+    "ticketNumber": "Ticket",
+    "ticketOpenedText": "Describe your problem and a staff member will answer soon. Close the ticket with the button below.",
+    "closeTicket": "Close ticket",
+    "ticketCreated": "Your ticket was created: {channel}",
+    "ticketClosing": "Ticket closed. This channel will be deleted in 5 seconds.",
+    "starboardTitle": "Starboard",
+    "threshold": "Threshold",
+    "thresholdInvalid": "Give a number between 1 and 50.",
+    "excludedChannels": "Excluded channels",
+    "excludedRoles": "Excluded roles",
+    "starboardUsage": "`!starboard channel #channel` · `!starboard threshold <n>` · `!starboard exclude #channel @role`",
+    "autoroleTitle": "Roles",
+    "autoRoles": "Auto roles",
+    "autoroleUsage": "`!autorole add|remove @role` · `!autorole self @role` · `!autorole unself @role` · `!autorole panel`",
+    "noSelfRoles": "No self roles yet. Add one with `!autorole self @role`.",
+    "selfRolesTitle": "Self roles",
+    "selfRolesText": "Press a button to add or remove a role.",
+    "selfRoleAdded": "Role added: {role}",
+    "selfRoleRemoved": "Role removed: {role}",
+    "analyticsTitle": "Server analytics",
+    "members": "Members",
+    "totalMessages": "Total messages",
+    "weekMessages": "Last 7 days messages",
+    "joins": "Joins",
+    "leaves": "Leaves",
+    "last7Days": "Last 7 days activity",
+    "topMembers": "Most active members"
+  },
+  "missions": {
+    "title": "Missions",
+    "daily": "Daily",
+    "weekly": "Weekly",
+    "seasonal": "Seasonal",
+    "period": "Period",
+    "progress": "Progress",
+    "reward": "Reward",
+    "claimed": "Reward claimed",
+    "ready": "Ready to claim - use `!claim`",
+    "claimable": "🎁 **{count}** mission reward(s) ready. Use `!claim`.",
+    "none": "No rewards ready yet. Keep playing!",
+    "nothingToClaim": "Nothing to claim right now. Complete missions first.",
+    "claimTitle": "Mission rewards",
+    "unknown": "Unknown mission: `{id}`. See `!missions`.",
+    "list": {
+      "d_messages": "Send 15 messages",
+      "d_games": "Play 3 games",
+      "d_xp": "Gain 50 XP",
+      "d_commands": "Use 5 commands",
+      "w_messages": "Send 100 messages",
+      "w_games": "Play 10 games",
+      "w_rep": "Give 2 reputation points",
+      "w_friends": "Make 1 new friend",
+      "s_messages": "Send 500 messages this season",
+      "s_games": "Play 30 games this season"
+    }
+  },
+  "season": {
+    "title": "Season Pass",
+    "level": "Season level",
+    "xp": "Season XP",
+    "toNext": "{xp} XP to the next level",
+    "maxLevel": "Maximum level reached!",
+    "rewardsClaimed": "Rewards claimed",
+    "rewards": "Rewards",
+    "rank": "Leaderboard",
+    "archive": "Archive",
+    "back": "Back",
+    "passTitle": "Reward Track",
+    "claimReward": "Claim level {level}",
+    "claimed": "Claimed level {level} reward!",
+    "claim_locked": "Level {level} is not reached yet.",
+    "claim_claimed": "Level {level} reward was already claimed.",
+    "claim_unknown": "Unknown reward level.",
+    "rankTitle": "Season Leaderboard",
+    "noRank": "No one has Season XP yet.",
+    "yourPosition": "Your position",
+    "archiveTitle": "Past Seasons",
+    "noArchive": "No finished seasons yet.",
+    "archiveNote": "Past seasons stay stored forever - your permanent level and achievements are never deleted."
+  },
+  "theme": {
+    "title": "Themes",
+    "usage": "Preview a theme with `!theme <id>`, then press Apply.",
+    "notOwned": "You don't own this theme. Buy it from `!shop`.",
+    "previewTitle": "Theme preview",
+    "name": "Theme",
+    "rarity": "Rarity",
+    "previewText": "This is how your profile accent will look.",
+    "apply": "Apply",
+    "cancel": "Cancel",
+    "appliedTitle": "Theme applied",
+    "applied": "Your profile now uses **{name}**."
+  },
+  "customize": {
+    "title": "Customization",
+    "preview": "Live preview of your profile style:",
+    "equipped": "Equipped",
+    "none": "You have no cosmetics yet. Buy some from `!shop`.",
+    "refresh": "Refresh",
+    "namePlaceholder": "Your Name",
+    "theme": "Themes",
+    "frame": "Frames",
+    "background": "Backgrounds"
+  },
+  "collection": {
+    "title": "Collection",
+    "empty": "Your collection is empty. Visit `!shop`.",
+    "footer": "Equip items with `!use <id>` · view history with `!transactions`.",
+    "kinds": {
+      "title": "Titles",
+      "theme": "Themes",
+      "frame": "Frames",
+      "background": "Backgrounds"
+    }
+  },
+  "badges": {
+    "title": "Badges",
+    "equippedTitle": "Equipped title",
+    "unlocked": "Unlocked badges"
+  },
+  "music": {
+    "panelTitle": "Music Player",
+    "previousTitle": "Previous song",
+    "previousPlayed": "Returned to the previous track.",
+    "noPrevious": "There is no previous track in this session.",
+    "nothingPlaying": "Nothing is playing right now.",
+    "requester": "Requested by",
+    "duration": "Duration",
+    "artist": "Artist",
+    "source": "Source",
+    "volume": "Volume",
+    "loop": "Loop",
+    "upcoming": "{count} song(s) in the queue",
+    "prev": "Previous",
+    "pause": "Pause",
+    "resume": "Resume",
+    "skip": "Skip",
+    "stop": "Stop",
+    "shuffle": "Shuffle",
+    "queue": "Queue",
+    "queueTitle": "Music queue",
+    "queueEmpty": "The queue is empty.",
+    "previous": "Previous page",
+    "next": "Next page",
+    "sessionEnded": "This music session has ended.",
+    "playUsage": "Usage: `!play <url | file | search>`",
+    "ytdlpMissing": "Search and YouTube need yt-dlp installed on the machine. Direct audio URLs and local files work now.",
+    "invalidSource": "I could not resolve that audio source.",
+    "duplicate": "That song is already playing or queued.",
+    "addedTitle": "Added to queue",
+    "added": "**{title}**\nPosition: {position}",
+    "noVoice": "Join a voice channel first.",
+    "noPermission": "I don't have permission to join your voice channel.",
+    "noSpeak": "I don't have permission to speak in your voice channel.",
+    "wrongChannel": "Music commands only work in {channel}.",
+    "djOnly": "Only {role} can control music.",
+    "noSession": "Nothing is playing right now.",
+    "sameChannel": "Join the same voice channel as the bot.",
+    "pauseTitle": "Pause",
+    "paused": "Music paused.",
+    "resumed": "Music resumed.",
+    "nothingPaused": "Nothing is paused.",
+    "resumeTitle": "Resume",
+    "skipTitle": "Skip",
+    "skipped": "Skipped to the next song.",
+    "stopTitle": "Stop",
+    "stopped": "Music stopped and the queue was cleared.",
+    "volumeTitle": "Volume",
+    "volumeCurrent": "Current volume: **{volume}%**. Give a number 1-100 to change it.",
+    "volumeSet": "Volume set to **{volume}%**.",
+    "seekUsage": "Usage: `!seek <seconds | m:ss>`",
+    "seekTitle": "Seek",
+    "seekDone": "Jumped to **{time}**.",
+    "loopTitle": "Loop",
+    "loopSet": "Loop mode: **{mode}**.",
+    "shuffleTitle": "Shuffle",
+    "shuffleOn": "The queue was shuffled.",
+    "shuffleOff": "Shuffle toggled off.",
+    "removeUsage": "Usage: `!remove <queue number>`",
+    "removeInvalid": "That queue number does not exist.",
+    "removeTitle": "Removed",
+    "removeDone": "Removed **{title}** from the queue.",
+    "clearTitle": "Queue cleared",
+    "clearDone": "Removed **{count}** song(s) from the queue.",
+    "leaveTitle": "Left voice",
+    "left": "I left the voice channel and ended the session.",
+    "joinTitle": "Joined voice",
+    "joined": "Joined {channel}.",
+    "settingsTitle": "Music settings",
+    "role": "role",
+    "defaultVolume": "Default volume",
+    "channel": "Music channel",
+    "panel": "Control panel",
+    "settingsUsage": "`!musicset dj @role` · `!musicset volume <1-100>` · `!musicset channel #ch` · `!musicset panel on|off`",
+    "notInChannel": "Join the voice channel of the player to control it.",
+    "oldPanel": "This panel belongs to another server or an old session.",
+    "filterTitle": "Sound filter",
+    "filter": "Filter"
+  }
+}
